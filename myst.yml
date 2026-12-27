@@ -62,5 +62,7 @@ site:
     - title: Original OER
       url: https://scholarworks.uark.edu/oer/3/
   nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
     - title: Sources & Attribution
       url: https://github.com/QuadriviumPress/universityPhysicsIClassicalMechanics/blob/main/SOURCES.md
