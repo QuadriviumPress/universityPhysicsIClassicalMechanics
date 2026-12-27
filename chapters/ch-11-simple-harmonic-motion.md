@@ -4,6 +4,8 @@ short_title: "Chapter 11"
 label: ch-11
 ---
 
+[In summary](#sec-11.4) · [Examples](#sec-11.5) · [Problems](#sec-11.7)
+
 (sec-11.1)=
 ## 11.1 Introduction: the physics of oscillations
 

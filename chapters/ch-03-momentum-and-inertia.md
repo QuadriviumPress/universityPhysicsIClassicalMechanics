@@ -4,6 +4,8 @@ short_title: "Chapter 3"
 label: ch-3
 ---
 
+[In summary](#sec-3.4) · [Examples](#sec-3.5) · [Problems](#sec-3.6)
+
 (sec-3.1)=
 ## 3.1 Inertia
 

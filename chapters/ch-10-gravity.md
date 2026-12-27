@@ -4,6 +4,8 @@ short_title: "Chapter 10"
 label: ch-10
 ---
 
+[In summary](#sec-10.3) · [Examples](#sec-10.4) · [Problems](#sec-10.6)
+
 (sec-10.1)=
 ## 10.1 The inverse-square law
 

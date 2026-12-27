@@ -4,6 +4,8 @@ short_title: "Chapter 13"
 label: ch-13
 ---
 
+[In summary](#sec-13.5) · [Examples](#sec-13.6) · [Problems](#sec-13.7)
+
 (sec-13.1)=
 ## 13.1 Introduction
 

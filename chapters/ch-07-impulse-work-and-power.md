@@ -4,6 +4,8 @@ short_title: "Chapter 7"
 label: ch-7
 ---
 
+[In summary](#sec-7.6) · [Examples](#sec-7.7) · [Problems](#sec-7.8)
+
 (sec-7.1)=
 ## 7.1 Introduction: work and impulse
 

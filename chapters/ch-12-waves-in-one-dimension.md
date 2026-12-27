@@ -4,6 +4,8 @@ short_title: "Chapter 12"
 label: ch-12
 ---
 
+[In summary](#sec-12.4) · [Examples](#sec-12.5) · [Problems](#sec-12.7)
+
 (sec-12.1)=
 ## 12.1 Traveling waves
 

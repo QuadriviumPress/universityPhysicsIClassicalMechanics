@@ -4,6 +4,8 @@ short_title: "Chapter 2"
 label: ch-2
 ---
 
+[In summary](#sec-2.4) · [Examples](#sec-2.5) · [Problems](#sec-2.6)
+
 (sec-2.1)=
 ## 2.1 The law of inertia
 

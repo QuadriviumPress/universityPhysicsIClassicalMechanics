@@ -4,6 +4,8 @@ short_title: "Chapter 8"
 label: ch-8
 ---
 
+[In summary](#sec-8.5) · [Examples](#sec-8.6) · [Problems](#sec-8.8)
+
 (sec-8.1)=
 ## 8.1 Dealing with forces in two dimensions
 

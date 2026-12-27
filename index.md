@@ -14,6 +14,13 @@ This is a web-native MyST Markdown edition of the Fall 2019 revision of
 mechanics for scientists and engineers, followed by waves and a brief
 introduction to thermodynamics.
 
+## Start reading
+
+Read the [Preface](preface.md) or begin with
+[Reference frames, displacement, and velocity](chapters/ch-01-reference-frames-displacement-and-velocity.md).
+Use *In summary* to review the main results. Work through the examples
+before attempting the numbered problems.
+
 This edition preserves the content of the source textbook. Its canonical
 source is the MyST Markdown in this repository.
 

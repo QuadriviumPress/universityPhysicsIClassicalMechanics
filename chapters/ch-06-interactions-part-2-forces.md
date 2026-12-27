@@ -4,6 +4,8 @@ short_title: "Chapter 6"
 label: ch-6
 ---
 
+[In summary](#sec-6.5) · [Examples](#sec-6.6) · [Problems](#sec-6.7)
+
 (sec-6.1)=
 ## 6.1 Force
 

@@ -4,6 +4,8 @@ short_title: "Chapter 1"
 label: ch-1
 ---
 
+[In summary](#sec-1.4) · [Examples](#sec-1.5) · [Problems](#sec-1.6)
+
 (sec-1.1)=
 ## 1.1 Introduction
 

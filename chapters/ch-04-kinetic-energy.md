@@ -4,6 +4,8 @@ short_title: "Chapter 4"
 label: ch-4
 ---
 
+[In summary](#sec-4.3) · [Examples](#sec-4.4) · [Problems](#sec-4.5)
+
 (sec-4.1)=
 ## 4.1 Kinetic Energy
 
