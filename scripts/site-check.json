@@ -1,6 +1,7 @@
 {
   "search": {
-    "ch-01-reference-frames-displacement-and-velocity": true
+    "ch-01-reference-frames-displacement-and-velocity": true,
+    "sources": false
   },
   "maxWebBytes": 9000000,
   "maxExportBytes": 1000000
