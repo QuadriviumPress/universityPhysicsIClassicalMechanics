@@ -17,7 +17,7 @@ npm run check
 
 ## Intentional differences
 
-- `verify` runs `python3 scripts/verify_book.py`, copied from bindery's `scripts/myst-verify-base.py`.
+- `verify` runs `myst-tools verify` and `myst-tools structure`.
 
 ## Presentation gap
 
