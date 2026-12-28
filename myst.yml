@@ -1,4 +1,6 @@
 version: 1
+# Shared navigation, theme and link rules. Run npm ci first.
+extends: node_modules/@quadriviumpress/myst-tools/myst.base.yml
 project:
   title: "University Physics I: Classical Mechanics"
   short_title: "University Physics I"
@@ -22,15 +24,6 @@ project:
   license: CC-BY-SA-4.0
   open_access: true
   github: QuadriviumPress/universityPhysicsIClassicalMechanics
-  # Remote hosts often answer 403, 404, or 5xx to the CI checker even when the
-  # page is fine in a browser. Internal links and missing files still fail.
-  error_rules:
-    - rule: link-resolves
-      severity: ignore
-      keys:
-        - "{http,https}://**"
-    - rule: doi-link-valid
-      severity: ignore
   toc:
     - file: index.md
     - file: preface.md
@@ -50,7 +43,6 @@ project:
     - file: SOURCES.md
       searchable: false
 site:
-  template: book-theme
   title: "University Physics I: Classical Mechanics"
   options:
     style: css/custom.css
@@ -62,8 +54,3 @@ site:
   actions:
     - title: Original OER
       url: https://scholarworks.uark.edu/oer/3/
-  nav:
-    - title: Book catalogue
-      url: https://quadriviumpress.github.io/
-    - title: Sources & Attribution
-      url: /sources
