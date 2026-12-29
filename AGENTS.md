@@ -29,4 +29,6 @@ npm run check
 
 ## Presentation gap
 
-Problems are heading trees (`### Problem 1`), sometimes with an explicit target. They are not `{exercise}` directives, and answers are not `{solution}` dropdowns. The LibreTexts heading style is kept until a later presentation pass.
+Chapters 4–7 use `{exercise}` for the end-of-chapter problems, with `ch-N-problem-M` labels and an `:enumerator:` of `N.M`. Keep those labels, since they are published link targets. Chapters 1–3 and 9–13 still use `### Problem M` headings, and chapter 8 has run-in "Problem M" paragraphs. Convert them the same way, but keep `### Other questions` in chapter 13 as a heading outside the exercises.
+
+The source supplies no answers to these problems, so do not add empty `{solution}` dropdowns. The `### Solution` headings belong to the worked examples. Keep those examples as visible, numbered sections, because the text cites their numbers.

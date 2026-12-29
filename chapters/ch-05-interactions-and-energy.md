@@ -429,17 +429,20 @@ The potential energy function reconstructed from the information available for t
 (sec-5.8)=
 ## 5.8 Problems
 
-(ch-5-problem-1)=
-### Problem 1
+```{exercise}
+:label: ch-5-problem-1
+:enumerator: 5.1
 
 A particle is in a region where the potential energy has the form $U=5 / x$ (in joules, if $x$ is in meters).\
 (a) Sketch this potential energy function for $x>0$.\
 (b) Assuming the particle starts at rest at $x=0.5 \mathrm{~m}$, which way will it go if released? Why?\
 (c) Under the assumption in part (b), what will be the particle's kinetic energy after it has moved 0.1 m from its original position?\
 (d) Now assume that initially the particle is at $x=1 \mathrm{~m}$, moving towards the left with an initial velocity $v_{i}=2 \mathrm{~m} / \mathrm{s}$. If the mass of the particle is 1 kg , how close to the origin can it get before it stops?
+```
 
-(ch-5-problem-2)=
-### Problem 2
+```{exercise}
+:label: ch-5-problem-2
+:enumerator: 5.2
 
 A \"ballistic pendulum\" is a device (now largely obsolete, but very useful in its day) to measure the speed of a bullet as it hits a target. Let the target be a block of wood suspended from a string, as in the figure below. When the bullet hits, it is embedded in the wood, and together they swing, like a pendulum, to some maximum height $h$. The question is, how do you find the initial speed of the bullet $\left(v_{i}\right)$ if you know the mass of the bullet $\left(m_{1}\right)$, the mass of the block $\left(m_{2}\right)$, and the height $h ?$
 
@@ -448,9 +451,11 @@ A \"ballistic pendulum\" is a device (now largely obsolete, but very useful in i
 :alt: Ballistic pendulum. (a) Before the bullet hits. (b) After the bullet hits and is embedded in the block, at the maximum height of the swing.
 Ballistic pendulum. (a) Before the bullet hits. (b) After the bullet hits and is embedded in the block, at the maximum height of the swing.
 :::
+```
 
-(ch-5-problem-3)=
-### Problem 3
+```{exercise}
+:label: ch-5-problem-3
+:enumerator: 5.3
 
 You drop a 0.5 kg ball from a height of 2 m , and it bounces back to a height of 1.5 m . Consider the system formed by the ball and the Earth, so we can speak properly of its gravitational potential\
 energy.\
@@ -462,9 +467,11 @@ energy.\
 (f) On the graphs below, draw the energy bar diagrams for the system: (1) as the ball leaves your hand; (2) just before it hits the ground (assume $h=0$ for practical purposes); (3) just after it leaves the ground on its way up ( $h=0$ still), and (4) at the top of its (first) bounce. Make sure to do this to scale, consistent with the values for the energies you have calculated above.
 
 ![Energy bar diagrams for the bouncing ball problem](../images/2024_09_14_9969b06773f10b6936e8g-128.jpg)
+```
 
-(ch-5-problem-4)=
-### Problem 4
+```{exercise}
+:label: ch-5-problem-4
+:enumerator: 5.4
 
 A $60-\mathrm{kg}$ skydiver jumps from an airplane 4000 m above the earth. After falling 450 m , he reaches a terminal speed of $55 \mathrm{~m} / \mathrm{s}$ (about 120 mph ). This means that after this time his speed does not increase any more.\
 (a) At the moment of the jump, what is the initial (gravitational) potential energy of the system formed by the earth and the skydiver? (Take $U^{G}=0$ at ground level.)\
@@ -474,8 +481,11 @@ A $60-\mathrm{kg}$ skydiver jumps from an airplane 4000 m above the earth. After
 (e) Can the skydiver and the earth below (excluding the atmosphere!) be considered a closed system\
 here? Explain.\
 (f) After the skydiver reaches terminal speed (and before he opens his parachute), he falls for a while at constant speed. What kind of energy conversion is taking place during this time? (Consider the system to be the earth, the skydiver, and the air around him).
+```
 
-(ch-5-problem-5)=
-### Problem 5
+```{exercise}
+:label: ch-5-problem-5
+:enumerator: 5.5
 
-You shoot a 1-kg projectile straight up from a spring toy gun, and find that it reaches a height of 5 m . (How do you figure out the height? From the time of flight, of course! See problem 2 from {ref}`Chapter 2 <ch-2>`.) You also measure that when you load the gun, the spring compresses a distance 10 cm . What is the value of the spring constant?
+You shoot a 1-kg projectile straight up from a spring toy gun, and find that it reaches a height of 5 m . (How do you figure out the height? From the time of flight, of course! See {ref}`problem 2 from Chapter 2 <ch-2-problem-2>`.) You also measure that when you load the gun, the spring compresses a distance 10 cm . What is the value of the spring constant?
+```
