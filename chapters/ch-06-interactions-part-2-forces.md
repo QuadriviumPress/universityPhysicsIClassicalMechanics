@@ -511,6 +511,7 @@ $$F=m a=1400 \mathrm{~kg} \times 1.34 \frac{\mathrm{m}}{\mathrm{s}^{2}}=1880 \ma
 (c) This is the free-body diagram. Note the force of static friction pointing forward, in the direction of the acceleration. The forces have been drawn to scale.
 
 ![Free-body diagram of a car accelerating](../images/2024_09_14_9969b06773f10b6936e8g-149.jpg)
+
 (d) This is the opposite of part (a): the driver now relies on the force of static friction to slow down the car. The shortest stopping distance will correspond to the largest (in magnitude) acceleration, as per our old friend, {numref}`Eq. %s <eq-2.10>`:
 
 :::{math}
@@ -537,6 +538,7 @@ $$\Delta x=\frac{v_{i}^{2}}{2 \mu_{s} g}=\frac{(13.4 \mathrm{~m} / \mathrm{s})^{
 \(e\) Here is the free-body diagram. The interesting feature is that the force of static friction has reversed direction relative to parts (a)-(c). It is also much larger than before. (The forces are again to scale.)
 
 ![Free-body diagram of a car braking with kinetic friction](../images/2024_09_14_9969b06773f10b6936e8g-150.jpg)
+
 (f) The math for this part is basically identical to that in part (d). The difference, physically, is that now you are dealing with the force of kinetic (or \"sliding\") friction, and that is always given by $F^{k}=\mu_{k} F^{n}$ (this is not an upper limit, it's just what $F^{k}$ is). So we have $a=-F^{k} / m=-\mu_{k} g$, and, just as before (but with $\mu_{k}$ replacing $\mu_{s}$ ),
 
 $$\Delta x=\frac{v_{i}^{2}}{2 \mu_{k} g}=\frac{(13.4 \mathrm{~m} / \mathrm{s})^{2}}{2 \times 0.2 \times 9.81 \mathrm{~m} / \mathrm{s}^{2}}=45.8 \mathrm{~m}$$
@@ -546,42 +548,54 @@ This is a huge distance, close to half a football field! If these numbers are ac
 (sec-6.7)=
 ## 6.7 Problems
 
-(ch-6-problem-1)=
-### Problem 1
+```{exercise}
+:label: ch-6-problem-1
+:enumerator: 6.1
 
-\(a\) Draw a free-body diagram for the skydiver in Problem 4 of {ref}`Chapter 5 <ch-5>`.\
+\(a\) Draw a free-body diagram for the skydiver in {ref}`Problem 4 of Chapter 5 <ch-5-problem-4>`.\
 (b) What is the magnitude of the air drag force on the skydiver, after he reaches terminal speed?
+```
 
-(ch-6-problem-2)=
-### Problem 2
+```{exercise}
+:label: ch-6-problem-2
+:enumerator: 6.2
 
 A book is sent sliding along a table with an initial velocity of $2 \mathrm{~m} / \mathrm{s}$. It slides for 1.5 m before coming to a stop. What is the coefficient of kinetic friction between the book and the table?
+```
 
-(ch-6-problem-3)=
-### Problem 3
+```{exercise}
+:label: ch-6-problem-3
+:enumerator: 6.3
 
 You are pulling on a block of mass 4 kg that is attached, via a rope of negligible mass, to another block, of mass 6 kg . The coefficient of kinetic friction between the blocks and the surface on which they are sliding is $\mu_{k}$. You find that when you apply a force of 20 N , the whole thing moves at constant velocity.\
 (a) Draw a free-body diagram for each of the two blocks\
 (b) What is the coefficient of kinetic friction between the blocks and the surface?\
 (c) What is the tension in the rope?
+```
 
-(ch-6-problem-4)=
-### Problem 4
+```{exercise}
+:label: ch-6-problem-4
+:enumerator: 6.4
 
 A box of mass 2 kg is sitting on top of a sled of mass 5 kg , which is resting on top of a frictionless surface (ice).\
 (a) What is the normal force exerted by the box on the sled? (And by the sled back on the box.)\
 (b) If you pull on the sled with a force of 35 N , how large does the coefficient of static friction, $\mu_{s}$, between the box and the sled have to be, in order for the box to move with the sled? Draw free-body diagrams for the box and for the sled under this assumption (that they move together).\
 (c) Suppose that $\mu_{s}$ is less than the value you got in part (b), so the box starts to slide back (relative to the sled). If the coefficient of kinetic friction $\mu_{k}$ between the box and the sled is 0.15 , what is the acceleration of the sled, and what is the acceleration of the box, while they are sliding relative to each other (so, before the box falls off, and while you are still pulling with a $35-\mathrm{N}$ force)? Draw again the free-body diagrams appropriate to this situation.
+```
 
-(ch-6-problem-5)=
-### Problem 5
+```{exercise}
+:label: ch-6-problem-5
+:enumerator: 6.5
 
 You stick two objects together, one with a mass of 10 kg and one with a mass of 5 kg , using a glue that is supposed to be able to provide up to 19 N of force before it fails. Suppose you then pull on the 10 kg block with a force of 30 N .\
 (a) What is the acceleration of the whole system?\
 (b) What is the force exerted on the 5 kg block, and where does it come from? Does the glue hold?\
 (c) Now suppose you pull on the 5 kg block instead with the same force. Does the glue hold this time?
+```
 
-(ch-6-problem-6)=
-### Problem 6
+```{exercise}
+:label: ch-6-problem-6
+:enumerator: 6.6
 
 Draw a free-body diagram for a $70-\mathrm{kg}$ person standing in an elevator carrying a $15-\mathrm{kg}$ backpack (do not consider the backpack a part of the person!). (a) if the elevator is not moving, and (b) if the elevator is accelerating downwards at $2 \mathrm{~m} / \mathrm{s}^{2}$. In each case, what is the magnitude of the normal force exerted on the person by the floor?
+```

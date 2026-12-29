@@ -97,6 +97,7 @@ You can probably figure out on your own now what happens after $t=6 \mathrm{~s}$
 called \"concave upwards\"), the acceleration is positive, whereas it is negative whenever the graph is convex (or \"concave downwards\"). It is (instantly) zero at those points where the curvature changes (which you may know as inflection points), as well as over stretches of time when the $x$-vs- $t$ graph is a straight line (motion with constant velocity).
 
 ![Position-time graph with positive acceleration](../images/2024_09_14_9969b06773f10b6936e8g-055(2).jpg)
+
 $a>0$
 
 :::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-055.jpg
@@ -108,6 +109,7 @@ What the $x$-vs- $t$ curves look like for the different possible signs of the ac
 $a<0$
 
 ![Position-time graph with zero acceleration](../images/2024_09_14_9969b06773f10b6936e8g-055(1).jpg)
+
 $a=0$\
 
 {numref}`Figure %s <fig-2.3>` (in the next page) shows position, velocity, and acceleration versus time for a hypothetical motion case. Please study it carefully until every feature of every graph makes sense, relative to the other two! You will see many other examples of this in the homework and the lab.
@@ -355,44 +357,55 @@ The graphs for this motion are shown earlier in the chapter, in {numref}`Figure 
 (sec-2.6)=
 ## 2.6 Problems
 
-(ch-2-problem-1)=
-### Problem 1
+```{exercise}
+:label: ch-2-problem-1
+:enumerator: 2.1
 
 You get on your bicycle and ride it with a constant acceleration of $0.5 \mathrm{~m} / \mathrm{s}^{2}$ for 20 s . After that, you continue riding at a constant velocity for a distance of 200 m . Finally, you slow to a stop, with a constant acceleration, over a distance of 20 m .
 
 ![Bicycle trip with constant acceleration segments](../images/2024_09_14_9969b06773f10b6936e8g-066.jpg)
+
 (a) How far did you travel while you were accelerating at $0.5 \mathrm{~m} / \mathrm{s}^{2}$, and what was your velocity at the end of that interval?\
 (b) After that, how long did it take you to cover the next 200 m ?\
 (c) What was your acceleration while you were slowing down to a stop, and how long did it take you to come to a stop?\
 (d) Considering the whole trip, what was your average velocity?\
 (e) Plot the position versus time, velocity versus time, and acceleration versus time graphs for the whole trip, in the grids provided above. Values at the beginning and end of each interval must be exact. Slopes and curvatures must be represented accurately. Do not draw any of the curves beyond the time the rider stops (or, if you do, make sure what you draw makes sense!).
+```
 
-(ch-2-problem-2)=
-### Problem 2
+```{exercise}
+:label: ch-2-problem-2
+:enumerator: 2.2
 
 You throw an object straight upwards and catch it again, when it comes down to the same initial height, 2 s later.\
 (a) How high did it rise above its initial height?\
 (b) With what initial speed did you throw it?\
 (Note: for this problem you should use the fact that, if air drag is negligible, the object will return to its initial height with the same speed it had initially.)
+```
 
-(ch-2-problem-3)=
-### Problem 3
+```{exercise}
+:label: ch-2-problem-3
+:enumerator: 2.3
 
 You are trying to catch up with a car that is in front of you on the highway. Initially you are both moving at $25 \mathrm{~m} / \mathrm{s}$, and the distance between you is 100 m . You step on the gas and sustain a constant acceleration for a time $\Delta t=30 \mathrm{~s}$, at which point you have pulled even with the other car.\
 (a) What is $25 \mathrm{~m} / \mathrm{s}$, in miles per hour?\
 (b) What was your acceleration over the 30 s time interval?\
 (c) How fast were you going when you caught up with the other car?
+```
 
-(ch-2-problem-4)=
-### Problem 4
+```{exercise}
+:label: ch-2-problem-4
+:enumerator: 2.4
 
-Go back to Problem 4 of {ref}`Chapter 1 <ch-1>`, and use the information in the figure to draw an accurate position vs. time graph for both runners.
+Go back to {ref}`Problem 4 of Chapter 1 <ch-1-problem-4>`, and use the information in the figure to draw an accurate position vs. time graph for both runners.
+```
 
-(ch-2-problem-5)=
-### Problem 5
+```{exercise}
+:label: ch-2-problem-5
+:enumerator: 2.5
 
 A child on a sled slides (starting from rest) down an icy slope that makes an angle of $15^{\circ}$ with the horizontal. After sliding 20 m down the slope, the child enters a flat, slushy region, where she slides for 2.0 s with a constant negative acceleration of $-1.5 \mathrm{~m} / \mathrm{s}^{2}$ with respect to her direction of motion. She then slides up another icy slope that makes a $20^{\circ}$ angle with the horizontal.\
 (a) How fast was the child going when she reached the bottom of the first slope? How long did it take her to get there?\
 (b) How long was the flat stretch at the bottom?\
 (c) How fast was the child going as she started up the second slope?\
 (d) How far up the second slope did she slide?
+```

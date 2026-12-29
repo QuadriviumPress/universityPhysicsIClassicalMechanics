@@ -425,27 +425,34 @@ This is of the same order of magnitude as (but larger than) the speed of sound i
 (sec-13.7)=
 ## 13.7 Problems
 
-(ch-13-problem-1)=
-### Problem 1
+```{exercise}
+:label: ch-13-problem-1
+:enumerator: 13.1
 
 Consider a system of two objects in contact, one initially hotter than the other, so they may directly exchange thermal energy, in isolation from the rest of the world. According to the laws of thermodynamics, what must happen to the system's total energy and entropy? (Do they change, increase, decrease, stay constant\...?)
+```
 
-(ch-13-problem-2)=
-### Problem 2
+```{exercise}
+:label: ch-13-problem-2
+:enumerator: 13.2
 
-Consider the same two objects in Problem 1 and suppose the heat capacity of the colder object is much greater than the heat capacity of the hotter one. When the system reaches thermal equilibrium, will its final temperature will be closer to the initial temperature of the hot object, the colder object, or exactly halfway between the two initial temperatures? Why?
+Consider the same two objects in {ref}`Problem 1 <ch-13-problem-1>` and suppose the heat capacity of the colder object is much greater than the heat capacity of the hotter one. When the system reaches thermal equilibrium, will its final temperature will be closer to the initial temperature of the hot object, the colder object, or exactly halfway between the two initial temperatures? Why?
+```
 
-(ch-13-problem-3)=
-### Problem 3
+```{exercise}
+:label: ch-13-problem-3
+:enumerator: 13.3
 
 Which of the following is not a valid formulation of the second law of thermodynamics?\
 (a) For any system in thermal equilibrium, there exists a state variable, called entropy, with the property that it can never decrease for a closed system.\
 (b) No process is possible whose sole result is the transfer of heat from a cooler to a hotter body.\
 (c) It is impossible for an engine that operates in a cycle, taking in heat from a hot reservoir at temperature $T_{h}$ and exhausting heat to a cold reservoir at temperature $T_{c}$, to do work with an efficiency greater than $1-T_{c} / T_{h}$.\
 (d) The entropy of any system goes to zero as $T$ (the absolute, or Kelvin) temperature goes to zero.
+```
 
-(ch-13-problem-4)=
-### Problem 4
+```{exercise}
+:label: ch-13-problem-4
+:enumerator: 13.4
 
 Which of the following statements is true?\
 (a) Once the entropy of a system increases, it is impossible to bring it back down.\
@@ -453,6 +460,7 @@ Which of the following statements is true?\
 (c) It is always possible to reduce the entropy of a system, for instance, by cooling it.\
 (d) All of the above statements are true.\
 (e) None of the above statements are true.
+```
 
 (ch-13-other-questions)=
 ### Other questions

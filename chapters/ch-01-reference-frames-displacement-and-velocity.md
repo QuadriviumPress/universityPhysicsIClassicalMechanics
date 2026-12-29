@@ -504,12 +504,11 @@ Two girls, Ann and Becky (yes, A and B) decide to have a race while they wait fo
 
 I am going to solve this in the format that you will be required to use this semester for most of the homework and exam problems. I will not be able to do this for every single example, but you should! Please follow this carefully.
 
-To begin with, you must draw a sketch of the situation described in the problem, detailed enough to include all the relevant information you are given. Here is mine:\
-![Problem sketch, going out](../images/2024_09_14_9969b06773f10b6936e8g-042(1).jpg)
-going out
+To begin with, you must draw a sketch of the situation described in the problem, detailed enough to include all the relevant information you are given. Here is mine:
 
-![Problem sketch, coming back](../images/2024_09_14_9969b06773f10b6936e8g-042.jpg)
-coming back
+![Sketches of Ann (labeled Alice) on the moving walkway and Becky on the floor, going out on the left and coming back on the right, with their velocities labeled](../images/2024_09_14_9969b06773f10b6936e8g-042(1).jpg)
+
+Left: going out. Right: coming back.
 
 Note that I have drawn one picture for each half of the race, and that all the information given in the text of the problem is there. The figure makes it clear also the notation I will be using for each of the girls' velocities, and to see at a glance what is happening.
 
@@ -575,8 +574,9 @@ Part (e): You may find this a bit surprising, but if you think about it the expl
 (sec-1.6)=
 ## 1.6 Problems
 
-(ch-1-problem-1)=
-### Problem 1
+```{exercise}
+:label: ch-1-problem-1
+:enumerator: 1.1
 
 ![Position versus time graph of an object in motion](../images/2024_09_14_9969b06773f10b6936e8g-045.jpg)
 
@@ -590,9 +590,11 @@ Answer the following questions, and provide a brief justification for your answe
 (e) What is the distance traveled between $t=1 \mathrm{~s}$ and $t=4 \mathrm{~s}$ ?\
 (f) What is the instantaneous velocity of the object at $t=1.5 \mathrm{~s}$ ?\
 (g) What is its average velocity between $t=1 \mathrm{~s}$ and $t=3 \mathrm{~s}$ ?
+```
 
-(ch-1-problem-2)=
-### Problem 2
+```{exercise}
+:label: ch-1-problem-2
+:enumerator: 1.2
 
 A particle is initially at $x_{i}=3 \mathrm{~m}, y_{i}=-5 \mathrm{~m}$, and after a while it is found at the coordinates $x_{f}=-4 \mathrm{~m}, y_{f}=2 \mathrm{~m}$.\
 (a) On the grid below (next page), draw the initial and final position vectors, and the displacement vector.\
@@ -600,32 +602,40 @@ A particle is initially at $x_{i}=3 \mathrm{~m}, y_{i}=-5 \mathrm{~m}$, and afte
 (c) What are the magnitude and direction of the displacement vector? (You can specify the direction by the angle it makes with either the positive $x$ or the positive $y$ axis.)
 
 ![Coordinate grid for drawing position and displacement vectors](../images/2024_09_14_9969b06773f10b6936e8g-046.jpg)
+```
 
-(ch-1-problem-3)=
-### Problem 3
+```{exercise}
+:label: ch-1-problem-3
+:enumerator: 1.3
 
 Marshall Dillon is riding at 30 mph after the robber of the Dodge City bank, who has a head start of 15 minutes, but whose horse can only make 25 mph on a good day. How long does it take for Dillon to catch up with the bad guy, and how far from Dodge City are they when this happens? (Assume the road is straight, for simplicity.)
+```
 
-(ch-1-problem-4)=
-### Problem 4
+```{exercise}
+:label: ch-1-problem-4
+:enumerator: 1.4
 
 The picture below shows the velocity versus time graph of the first 21 seconds of a race between two friends, \"Red\" and \"Green.\"\
 (a) Who is ahead at $t=10 \mathrm{~s}$, and by how much?\
 (b) Who passes the 100 m marker first?
 
 ![Position versus time graph for two runners](../images/2024_09_14_9969b06773f10b6936e8g-046(1).jpg)
+```
 
-(ch-1-problem-5)=
-### Problem 5
+```{exercise}
+:label: ch-1-problem-5
+:enumerator: 1.5
 
 You are trying to pass a truck on the highway. The truck is driving at 55 mph , so you speed up to 60 mph and move over to the left lane. If the truck is 17 m long, and your car is 3 m long\
 (a) how long does it take you to pass the truck completely?\
 (b) How far (along the highway) have you traveled in that time?
 
 Note: to answer part (a) look at the problem from the perspective of the truck driver. How far are you going relative to him, and how far would it take you to cover 20 m at that speed?
+```
 
-(ch-1-problem-6)=
-### Problem 6
+```{exercise}
+:label: ch-1-problem-6
+:enumerator: 1.6
 
 Suppose the position function of a particle moving in one dimension is given by
 
@@ -639,11 +649,14 @@ where the coefficients are such that the result will be in meters if you enter t
 - If you know calculus, calculate the derivative of {eq}`eq-1.30` and evaluate it at $t=2 \mathrm{~s}$.
 
 - If you do not yet know how to take derivatives, calculate the limit in the definition {eq}`eq-1.8`. That is to say, calculate $\Delta x / \Delta t$ with $t_{i}=2 \mathrm{~s}$ and $\Delta t$ equal, first, to 0.1 s , then to 0.01 s , and then to 0.001 s . You will need to keep more than the usual 4 decimals in the intermediate calculations if you want an accurate result, but you should still report only 3 significant digits in the final result.
+```
 
-(ch-1-problem-7)=
-### Problem 7
+```{exercise}
+:label: ch-1-problem-7
+:enumerator: 1.7
 
 Suppose you are rowing across a river, as in {numref}`Figure %s <fig-1.7>`. Your speed is 2 miles per hour relative to the current, which is moving at a leisurely 1 mile per hour. If the river is 10 m wide,\
 (a) How far downstream do you end up?\
 (b) To row straight across you would need to have an upstream velocity component (relative to the current). How large would that be?\
 (c) If your rowing speed is still only 2 miles per hour, how long does it take you to row across the river now?
+```

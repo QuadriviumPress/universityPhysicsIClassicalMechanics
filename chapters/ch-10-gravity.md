@@ -347,9 +347,11 @@ Newton's second law).
 (a) gravity $g, a=-g$
 
 ![Elevator free-body diagram with gravity and upward acceleration minus g](../images/2024_09_14_9969b06773f10b6936e8g-256(1).jpg)
+
 (b) gravity $g, a=0$
 
 ![Elevator free-body diagram with gravity and zero acceleration](../images/2024_09_14_9969b06773f10b6936e8g-256(2).jpg)
+
 (c) no gravity, $a=g$
 
 In general, then, when your whole body is subjected to an upward acceleration $a$, it feels like your weight is increased by an amount $m a$. The same thing holds regardless of direction - a forward acceleration $a$ on a jet pilot's body feels like a \"weight\" ma pushing her against her seat. This is why these \"effective forces\" (or, more precisely, the accelerations that cause them) are measured in $g$ 's: a \"force\" of, say, $5 g$, means that the pilot feels pushed against her seat with a \"force\" equal to 5 times her weight. What's really happening, of course, is the opposite - her seat is pushing her forward, but her internal organs are being compressed (in order to provide that same forward acceleration) the way they would under a gravity force five times stronger than at the earth's surface.
@@ -521,6 +523,7 @@ An elongated moon revolving around a planet in a clockwise orbit, and at the sam
 (a)
 
 ![Tidal locking on an elongated moon, panel (a)](../images/2024_09_14_9969b06773f10b6936e8g-266(1).jpg)
+
 (b)
 
 Note that, by the same argument, we would expect the tidal forces on the Earth due to the moon to try and bring the Earth into tidal locking with the moon - that is, to try to bring the duration of an Earth day closer to that of a lunar month. Indeed, the moon's tidal forces have been slowing down the Earth's rotation for billions of years now, and continue to do so by about 15 microseconds every year. This process requires dissipation of energy, (which is in fact associated with the ocean tides: think of the frictional forces caused by the waves, as the tide comes in and out); however, to the extent that the Earth-moon system may be treated as isolated, its total angular momentum cannot change, and so the slowing-down of the Earth is accompanied by a very gradual increase in the radius of the moon's orbit-about 3.8 cm per year, currently-to keep the total angular momentum constant.
@@ -528,8 +531,9 @@ Note that, by the same argument, we would expect the tidal forces on the Earth d
 (sec-10.6)=
 ## 10.6 Problems
 
-(ch-10-problem-1)=
-### Problem 1
+```{exercise}
+:label: ch-10-problem-1
+:enumerator: 10.1
 
 Suppose you fire a projectile straight up from the Earth's North Pole with a speed of $10.5 \mathrm{~km} / \mathrm{s}$. Ignore air resistance.\
 (a) How far from the center of the Earth does the projectile rise? How high above the surface of the Earth is that? (The radius of the Earth is $R_{E}=6.37 \times 10^{6} \mathrm{~m}$, and the mass of the Earth is $M=5.97 \times 10^{24} \mathrm{~kg}$.)\
@@ -539,17 +543,21 @@ Now assume the projectile is fired horizontally instead, with the same speed. Th
 (d) What is the projectile's angular momentum around the center of the Earth?\
 (e) How far from the center of the Earth does it make it this time? (You will need to use conservation of energy and angular momentum to answer this one, unless you can think of a shortcut\...)\
 (f) Draw a sketch of the Earth and the projectile's trajectory.
+```
 
-(ch-10-problem-2)=
-### Problem 2
+```{exercise}
+:label: ch-10-problem-2
+:enumerator: 10.2
 
 You want to put a satellite in a geosynchronous orbit around the earth. (This means the asteroid takes 1 day to complete a turn around the earth.)\
 (a) At what height above the surface do you need to put it?\
 (b) How fast is it moving?\
 (c) How does the answer to (b) compare to the escape speed from the earth, for an object at this height?
+```
 
-(ch-10-problem-3)=
-### Problem 3
+```{exercise}
+:label: ch-10-problem-3
+:enumerator: 10.3
 
 Suppose that one day astronomers discover a new asteroid that moves on a very elliptical orbit around the sun. At the point of closest approach (perihelion), the asteroid is $1.61 \times 10^{8} \mathrm{~km}$ away from the (center of the) sun, and its speed is $38.9 \mathrm{~km} / \mathrm{s}$.\
 (a) What is the escape velocity from the sun at this distance? The mass of the sun is $2 \times 10^{30} \mathrm{~kg}$.\
@@ -561,30 +569,39 @@ from the sun). What is then its angular momentum?\
 (f) Draw a sketch of an elliptical orbit. On your sketch, indicate (1) the semimajor axis, and (2) qualitatively, where the sun might be.\
 (g) The point in its orbit where the asteroid is farthest away from the sun is called aphelion. Use conservation of energy and angular momentum to figure out the asteroid's distance to the sun at aphelion. (Hint: if solving simultaneous equations does not appeal to you, there is a formula in this chapter which you can use to answer this question fairly quickly, based on something you have calculated already.)\
 (h) How fast is the asteroid moving at aphelion?
+```
 
-(ch-10-problem-4)=
-### Problem 4
+```{exercise}
+:label: ch-10-problem-4
+:enumerator: 10.4
 
 The mass of the moon is $7.34 \times 10^{22} \mathrm{~kg}$, and its radius is about $1.74 \times 10^{6} \mathrm{~m}$\
 (a) What is the value of \" $g_{\text {moon }}$ \", that is, the acceleration of gravity for a falling object near the surface of the moon?\
 (b) What is the escape speed (from the moon) for an object on the surface of the moon?\
 (c) What is the escape speed from the earth for an object that is as far from the earth as the orbit of the moon?\
 (d) At some point between the earth and the moon, an object would be pulled with equal strength towards both bodies. How far from the earth is that point?
+```
 
-(ch-10-problem-5)=
-### Problem 5
+```{exercise}
+:label: ch-10-problem-5
+:enumerator: 10.5
 
 On August 17, 2017, the LIGO observatory reported the detection of gravitational waves from the merger of two neutron stars. Neutron stars are extremely dense (\"a teaspoon of neutron star material has a mass of about a billion tons\") and very small - only about 10 or 20 km in diameter. The stars were estimated to have been separated by about 300 km when the merger signal became detectable.\
 Let us start a little before that. Suppose the stars have the same mass, $M=2.6 \times 10^{30} \mathrm{~kg}$ (approximately 1.3 times the mass of the sun), and are separated (center-to-center distance) by 1000 km . They pull on each other gravitationally, and as a result each one moves in a circular orbit around their common center of mass. What is then (a) their period of revolution, and (b) their speed? (Hint: what is the centripetal force in this case?)
+```
 
-(ch-10-problem-6)=
-### Problem 6
+```{exercise}
+:label: ch-10-problem-6
+:enumerator: 10.6
 
 \(a\) Consider two possible circular orbits for a satellite around a planet, with radii $R_{1}$ and $R_{2}$. If $R_{1}<R_{2}$, which of the two orbits has (i) the largest total energy, and (ii) the largest total angular momentum? Explain.\
 (b) For an object in a circular orbit around a planet, how does the orbital velocity compare to the escape velocity from the same orbit?
+```
 
-(ch-10-problem-7)=
-### Problem 7
+```{exercise}
+:label: ch-10-problem-7
+:enumerator: 10.7
 
 Jupiter's distance to the sun is 5.2 astronomical units. How long does it take for Jupiter to complete\
 an orbit around the sun, in earth years? (Do not look it up! You need to show how you can calculate it using what you have learned in this chapter.)
+```

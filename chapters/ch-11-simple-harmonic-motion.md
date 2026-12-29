@@ -326,6 +326,7 @@ This depends only on the length of the pendulum, and remains constant even as th
 By a \"physical pendulum\" one means typically any pendulum-like device for which the moment of inertia is not given by the simple expression $I=m l^{2}$. This means that the mass is not concentrated into a single point-like particle a distance $l$ away from the point of suspension; rather, for example, the bob could have a size that is not negligible compared to $l$ (as in {numref}`Fig. %s <fig-11.1>`), or the \"string\" could have a substantial mass of its own - it could, for instance, be a chain, like in a playground swing, or a metal rod, as in most pendulum clocks.
 
 ![Physical pendulum with distributed mass, panel (a)](../images/2024_09_14_9969b06773f10b6936e8g-283(1).jpg)
+
 (a)
 
 :::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-283.jpg
@@ -393,6 +394,7 @@ Consider a block-spring system inside a box, as shown in the figure. The block i
 Suppose you pull the block 10 cm to the right and release it. The angular frequency of the oscillations is $30 \mathrm{rad} / \mathrm{s}$. Neglect friction between the block and the bottom of the box.
 
 ![Block on a spring inside a horizontal box](../images/2024_09_14_9969b06773f10b6936e8g-286.jpg)
+
 (a) What is the spring constant?\
 (b) What will be the amplitude of the oscillations?\
 (c) Taking to the right to be positive, at what point in the oscillation is the velocity minimum and what is its minimum value?\
@@ -456,13 +458,15 @@ To get an accelerometer, we provide the box with some readout mechanism that can
 While working on the lab on torques, you notice that a meter stick suspended from the middle behaves a little like a pendulum, in that it performs very slow oscillations when you tilt it slightly. Intrigued, you notice that it is suspended by a simple loop of string tied in a knot at the top (see figure). You measure the period of the oscillations to be about 5 s , and the width of the stick to be about 2.5 cm .
 
 ![Meter stick suspended as a physical pendulum](../images/2024_09_14_9969b06773f10b6936e8g-288.jpg)
+
 (a) What does this tell you about the quantity $I / M$, where $M$ is the mass of the stick, and $I$ its moment of inertia around a certain point?\
 (b) What is the \"certain point\" mentioned in (a)?
 
 (ch-11-solution-1)=
 ### Solution
 
-As the picture below shows, the stick will behave like a physical pendulum, oscillating around the point of suspension O, which in this case is just next to the stick, where the knot is. As seen in the blown-up detail, if the width of the stick is $w$, the center of mass of the stick is located a distance $d=w / 2$ away from the point of suspension:\
+As the picture below shows, the stick will behave like a physical pendulum, oscillating around the point of suspension O, which in this case is just next to the stick, where the knot is. As seen in the blown-up detail, if the width of the stick is $w$, the center of mass of the stick is located a distance $d=w / 2$ away from the point of suspension:
+
 ![Physical pendulum, panel (a)](../images/2024_09_14_9969b06773f10b6936e8g-288(1).jpg)
 
 As shown in {ref}`Section 11.3.2 <sec-11.3.2>`, we have then
@@ -532,9 +536,11 @@ Note: Just for the record, this is not the way dissipation in simple harmonic mo
 Suppose that you want to try and duplicate Cavendish's experiment to measure directly the gravitational force between two masses (and hence, indirectly, the value of $G$ ). You take two relatively small, identical objects, each of mass $m$, and attach them to the ends of a rod of length $l$ (let us say the mass of the rod is negligible, for simplicity), making a sort of dumbbell; then you suspend this from the ceiling, by the midpoint, using a nylon line.
 
 ![Torsion balance setup, panel (a)](../images/2024_09_14_9969b06773f10b6936e8g-292(1).jpg)
+
 (a)
 
 ![Torsion balance setup, panel (b)](../images/2024_09_14_9969b06773f10b6936e8g-292(2).jpg)
+
 (b)
 
 :::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-292.jpg
@@ -580,36 +586,46 @@ So, if you measure the angular displacement of the equilibrium position, you can
 (sec-11.7)=
 ## 11.7 Problems
 
-(ch-11-problem-1)=
-### Problem 1
+```{exercise}
+:label: ch-11-problem-1
+:enumerator: 11.1
 
 A block of mass $m$ is sliding on a frictionless, horizontal surface, with a velocity $v_{i}$. It hits an ideal spring, of spring constant $k$, which is attached to the wall. The spring compresses until the block momentarily stops, and then starts expanding again, so the block ultimately bounces off (see Example 5.6.2).\
 (a) Write down an equation of motion (a function $x(t)$ ) for the block, which is valid for as long as it is in contact with the spring. For simplicity, assume the block is initially moving to the right, take the time when it first makes contact with the spring to be $t=0$, and let the position of the block at that time to be $x=0$. Make sure that you express any constants in your equation (such as $A$ or $\omega$ ) in terms of the given data, namely, $m, v_{i}$, and $k$.\
 (b) Sketch the function $x(t)$ for the relevant time interval.
+```
 
-(ch-11-problem-2)=
-### Problem 2
+```{exercise}
+:label: ch-11-problem-2
+:enumerator: 11.2
 
 For this problem, imagine that you are on a ship that is oscillating up and down on a rough sea. Assume for simplicity that this is simple harmonic motion (in the vertical direction) with amplitude 5 cm and frequency 2 Hz . There is a box on the floor with mass $m=1 \mathrm{~kg}$.\
 (a) Assuming the box remains in contact with the floor throughout, find the maximum and minimum values of the normal force exerted on it by the floor over an oscillation cycle.\
 (b) How large would the amplitude of the oscillations have to become for the box to lose contact with the floor, assuming the frequency remains constant? (Hint: what is the value of the normal force at the moment the box loses contact with the floor?)
+```
 
-(ch-11-problem-3)=
-### Problem 3
+```{exercise}
+:label: ch-11-problem-3
+:enumerator: 11.3
 
 Imagine a simple pendulum swinging in an elevator. If the cable holding the elevator up was to snap, allowing the elevator to go into free fall, what would happen to the frequency of oscillation of the pendulum? Justify your answer.
+```
 
-(ch-11-problem-4)=
-### Problem 4
+```{exercise}
+:label: ch-11-problem-4
+:enumerator: 11.4
 
 Consider a block of mass $m$ attached to two springs, one on the left with spring constant $k_{1}$ and one on the right with spring constant $k_{2}$. Each spring is attached on the other side to a wall, and the block slides without friction on a horizontal surface. When the block is sitting at $x=0$, both springs are relaxed.\
 Write Newton's second law, $F=m a$, as a differential equation for an arbitrary position $x$ of the block. What is the period of oscillation of this system?
+```
 
-(ch-11-problem-5)=
-### Problem 5
+```{exercise}
+:label: ch-11-problem-5
+:enumerator: 11.5
 
 Consider the block hanging from a spring shown in {numref}`Figure %s <fig-11.6>`. Suppose the mass of the block is 1.5 kg and the system is at rest when the spring has been stretched 2 cm from its original length\
 (that is, with reference to the figure, $y_{0}-y_{0}^{\prime}=0.02 \mathrm{~m}$ ).\
 (a) What is the value of the spring constant $k$ ?\
 (b) If you stretch the spring by an additional 2 cm downward from this equilibrium position, and release it, what will be the frequency of the oscillations?\
 (c) Now consider the system formed by the spring, the block, and the earth. Take the \"zero\" of gravitational potential energy to be at the height $y_{0}^{\prime}$ (the equilibrium point; you may also use this as the origin for the vertical coordinate!), and calculate all the energies in the system (kinetic, spring/elastic, and gravitational) at the highest point in the oscillation, the equilibrium point, and the lowest point. Verify that the sum is indeed constant.
+```

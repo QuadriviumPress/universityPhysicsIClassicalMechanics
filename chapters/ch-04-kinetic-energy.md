@@ -445,41 +445,51 @@ So, even though the total kinetic energy is different in the two reference frame
 (sec-4.5)=
 ## 4.5 Problems
 
-(ch-4-problem-1)=
-### Problem 1
+```{exercise}
+:label: ch-4-problem-1
+:enumerator: 4.1
 
 A 71-kg man can throw a $1-\mathrm{kg}$ ball with a maximum speed of $6 \mathrm{~m} / \mathrm{s}$ relative to himself. Imagine that one day he decides to try to do that on roller skates. Starting from rest, he throws the ball as hard as he can, so it ends up moving at $6 \mathrm{~m} / \mathrm{s}$ relative to him, but he himself is recoiling as a result of the throw.\
 (a) Assuming conservation of momentum, find the velocities of the man and the ball relative to the ground.\
 (b) What is the kinetic energy of the system right after the throw? (By the system here we mean the man and the ball throughout.) Where did this kinetic energy come from?\
 (c) Is the man's reference frame inertial throughout this process? Why or why not?\
 (d) Does the center of mass of the system move at all throughout this process?
+```
 
-(ch-4-problem-2)=
-### Problem 2
+```{exercise}
+:label: ch-4-problem-2
+:enumerator: 4.2
 
-Analyze Problem 1 from {ref}`Chapter 3 <ch-3>` from the point of view of the system's kinetic energy. In particular, answer the following questions:\
+Analyze {ref}`Problem 1 from Chapter 3 <ch-3-problem-1>` from the point of view of the system's kinetic energy. In particular, answer the following questions:\
 (a) What is the total kinetic energy of the system before and after the collision? How much of this energy is translational (that is, center-of-mass kinetic energy), and how much is convertible?\
 (b) What kind of collision is this? (Elastic, inelastic, etc.) What is the coefficient of restitution?
+```
 
-(ch-4-problem-3)=
-### Problem 3
+```{exercise}
+:label: ch-4-problem-3
+:enumerator: 4.3
 
-Analyze Problem 2 from {ref}`Chapter 3 <ch-3>` from the point of view of the system's kinetic energy. In particular, answer the following questions:\
+Analyze {ref}`Problem 2 from Chapter 3 <ch-3-problem-2>` from the point of view of the system's kinetic energy. In particular, answer the following questions:\
 (a) What is the coefficient of restitution for the collision described in part (a) of the problem, and how much kinetic energy is \"lost\" in that collision?\
 (b) What is the coefficient of restitution for the collision described in part (b) of the problem, and how much kinetic energy is \"lost\" in that collision?
+```
 
-(ch-4-problem-4)=
-### Problem 4
+```{exercise}
+:label: ch-4-problem-4
+:enumerator: 4.4
 
 A $0.012-\mathrm{kg}$ bullet, traveling at $850 \mathrm{~m} / \mathrm{s}$, hits a $2-\mathrm{kg}$ block of wood that is initially at rest, and goes straight through it. Assume that the final velocity of the bullet relative to the block is $400 \mathrm{~m} / \mathrm{s}$, and that the system is isolated.\
 (a) What is the coefficient of restitution for this collision?\
 (b) How much kinetic energy is \"lost\" in the collision?\
 (c) What is the final velocity of the block?
+```
 
-(ch-4-problem-5)=
-### Problem 5
+```{exercise}
+:label: ch-4-problem-5
+:enumerator: 4.5
 
 A 2-kg object, moving at $1 \mathrm{~m} / \mathrm{s}$, collides with a $1-\mathrm{kg}$ object that is initially at rest. Assume they form an isolated system.\
 (a) What is the initial kinetic energy of the system? How much of this is center of mass energy, and how much is convertible?\
 (b) What is the maximum amount of kinetic energy that could be \"lost\" (converted to other forms of energy) in this collision?\
 (c) If $60 \%$ of the amount you calculated in part (b) is in fact converted into other forms of energy in the collision, what are the final velocities of the two objects?
+```
