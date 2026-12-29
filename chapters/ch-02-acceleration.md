@@ -97,6 +97,7 @@ You can probably figure out on your own now what happens after $t=6 \mathrm{~s}$
 called \"concave upwards\"), the acceleration is positive, whereas it is negative whenever the graph is convex (or \"concave downwards\"). It is (instantly) zero at those points where the curvature changes (which you may know as inflection points), as well as over stretches of time when the $x$-vs- $t$ graph is a straight line (motion with constant velocity).
 
 ![Position-time graph with positive acceleration](../images/2024_09_14_9969b06773f10b6936e8g-055(2).jpg)
+
 $a>0$
 
 :::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-055.jpg
@@ -108,6 +109,7 @@ What the $x$-vs- $t$ curves look like for the different possible signs of the ac
 $a<0$
 
 ![Position-time graph with zero acceleration](../images/2024_09_14_9969b06773f10b6936e8g-055(1).jpg)
+
 $a=0$\
 
 {numref}`Figure %s <fig-2.3>` (in the next page) shows position, velocity, and acceleration versus time for a hypothetical motion case. Please study it carefully until every feature of every graph makes sense, relative to the other two! You will see many other examples of this in the homework and the lab.

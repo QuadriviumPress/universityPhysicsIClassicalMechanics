@@ -504,11 +504,14 @@ Two girls, Ann and Becky (yes, A and B) decide to have a race while they wait fo
 
 I am going to solve this in the format that you will be required to use this semester for most of the homework and exam problems. I will not be able to do this for every single example, but you should! Please follow this carefully.
 
-To begin with, you must draw a sketch of the situation described in the problem, detailed enough to include all the relevant information you are given. Here is mine:\
+To begin with, you must draw a sketch of the situation described in the problem, detailed enough to include all the relevant information you are given. Here is mine:
+
 ![Problem sketch, going out](../images/2024_09_14_9969b06773f10b6936e8g-042(1).jpg)
+
 going out
 
 ![Problem sketch, coming back](../images/2024_09_14_9969b06773f10b6936e8g-042.jpg)
+
 coming back
 
 Note that I have drawn one picture for each half of the race, and that all the information given in the text of the problem is there. The figure makes it clear also the notation I will be using for each of the girls' velocities, and to see at a glance what is happening.

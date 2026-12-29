@@ -347,9 +347,11 @@ Newton's second law).
 (a) gravity $g, a=-g$
 
 ![Elevator free-body diagram with gravity and upward acceleration minus g](../images/2024_09_14_9969b06773f10b6936e8g-256(1).jpg)
+
 (b) gravity $g, a=0$
 
 ![Elevator free-body diagram with gravity and zero acceleration](../images/2024_09_14_9969b06773f10b6936e8g-256(2).jpg)
+
 (c) no gravity, $a=g$
 
 In general, then, when your whole body is subjected to an upward acceleration $a$, it feels like your weight is increased by an amount $m a$. The same thing holds regardless of direction - a forward acceleration $a$ on a jet pilot's body feels like a \"weight\" ma pushing her against her seat. This is why these \"effective forces\" (or, more precisely, the accelerations that cause them) are measured in $g$ 's: a \"force\" of, say, $5 g$, means that the pilot feels pushed against her seat with a \"force\" equal to 5 times her weight. What's really happening, of course, is the opposite - her seat is pushing her forward, but her internal organs are being compressed (in order to provide that same forward acceleration) the way they would under a gravity force five times stronger than at the earth's surface.
@@ -521,6 +523,7 @@ An elongated moon revolving around a planet in a clockwise orbit, and at the sam
 (a)
 
 ![Tidal locking on an elongated moon, panel (a)](../images/2024_09_14_9969b06773f10b6936e8g-266(1).jpg)
+
 (b)
 
 Note that, by the same argument, we would expect the tidal forces on the Earth due to the moon to try and bring the Earth into tidal locking with the moon - that is, to try to bring the duration of an Earth day closer to that of a lunar month. Indeed, the moon's tidal forces have been slowing down the Earth's rotation for billions of years now, and continue to do so by about 15 microseconds every year. This process requires dissipation of energy, (which is in fact associated with the ocean tides: think of the frictional forces caused by the waves, as the tide comes in and out); however, to the extent that the Earth-moon system may be treated as isolated, its total angular momentum cannot change, and so the slowing-down of the Earth is accompanied by a very gradual increase in the radius of the moon's orbit-about 3.8 cm per year, currently-to keep the total angular momentum constant.

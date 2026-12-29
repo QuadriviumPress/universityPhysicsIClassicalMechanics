@@ -326,6 +326,7 @@ This depends only on the length of the pendulum, and remains constant even as th
 By a \"physical pendulum\" one means typically any pendulum-like device for which the moment of inertia is not given by the simple expression $I=m l^{2}$. This means that the mass is not concentrated into a single point-like particle a distance $l$ away from the point of suspension; rather, for example, the bob could have a size that is not negligible compared to $l$ (as in {numref}`Fig. %s <fig-11.1>`), or the \"string\" could have a substantial mass of its own - it could, for instance, be a chain, like in a playground swing, or a metal rod, as in most pendulum clocks.
 
 ![Physical pendulum with distributed mass, panel (a)](../images/2024_09_14_9969b06773f10b6936e8g-283(1).jpg)
+
 (a)
 
 :::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-283.jpg
@@ -393,6 +394,7 @@ Consider a block-spring system inside a box, as shown in the figure. The block i
 Suppose you pull the block 10 cm to the right and release it. The angular frequency of the oscillations is $30 \mathrm{rad} / \mathrm{s}$. Neglect friction between the block and the bottom of the box.
 
 ![Block on a spring inside a horizontal box](../images/2024_09_14_9969b06773f10b6936e8g-286.jpg)
+
 (a) What is the spring constant?\
 (b) What will be the amplitude of the oscillations?\
 (c) Taking to the right to be positive, at what point in the oscillation is the velocity minimum and what is its minimum value?\
@@ -456,13 +458,15 @@ To get an accelerometer, we provide the box with some readout mechanism that can
 While working on the lab on torques, you notice that a meter stick suspended from the middle behaves a little like a pendulum, in that it performs very slow oscillations when you tilt it slightly. Intrigued, you notice that it is suspended by a simple loop of string tied in a knot at the top (see figure). You measure the period of the oscillations to be about 5 s , and the width of the stick to be about 2.5 cm .
 
 ![Meter stick suspended as a physical pendulum](../images/2024_09_14_9969b06773f10b6936e8g-288.jpg)
+
 (a) What does this tell you about the quantity $I / M$, where $M$ is the mass of the stick, and $I$ its moment of inertia around a certain point?\
 (b) What is the \"certain point\" mentioned in (a)?
 
 (ch-11-solution-1)=
 ### Solution
 
-As the picture below shows, the stick will behave like a physical pendulum, oscillating around the point of suspension O, which in this case is just next to the stick, where the knot is. As seen in the blown-up detail, if the width of the stick is $w$, the center of mass of the stick is located a distance $d=w / 2$ away from the point of suspension:\
+As the picture below shows, the stick will behave like a physical pendulum, oscillating around the point of suspension O, which in this case is just next to the stick, where the knot is. As seen in the blown-up detail, if the width of the stick is $w$, the center of mass of the stick is located a distance $d=w / 2$ away from the point of suspension:
+
 ![Physical pendulum, panel (a)](../images/2024_09_14_9969b06773f10b6936e8g-288(1).jpg)
 
 As shown in {ref}`Section 11.3.2 <sec-11.3.2>`, we have then
@@ -532,9 +536,11 @@ Note: Just for the record, this is not the way dissipation in simple harmonic mo
 Suppose that you want to try and duplicate Cavendish's experiment to measure directly the gravitational force between two masses (and hence, indirectly, the value of $G$ ). You take two relatively small, identical objects, each of mass $m$, and attach them to the ends of a rod of length $l$ (let us say the mass of the rod is negligible, for simplicity), making a sort of dumbbell; then you suspend this from the ceiling, by the midpoint, using a nylon line.
 
 ![Torsion balance setup, panel (a)](../images/2024_09_14_9969b06773f10b6936e8g-292(1).jpg)
+
 (a)
 
 ![Torsion balance setup, panel (b)](../images/2024_09_14_9969b06773f10b6936e8g-292(2).jpg)
+
 (b)
 
 :::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-292.jpg

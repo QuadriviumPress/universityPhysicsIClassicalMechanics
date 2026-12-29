@@ -19,6 +19,7 @@ You can see an example of how this works in a slinky. Start by stretching the sl
 pulse\" traveling down the slinky, with very little distortion; you may even be able to see it being reflected at the other end, and coming back, before all its energy is dissipated away.
 
 ![Compression pulse on a slinky showing displacement along x](../images/2024_09_14_9969b06773f10b6936e8g-298(1).jpg)
+
 direction of displacement of the medium ( x )\
 
 The compression pulse in the slinky in {numref}`Fig. %s <fig-12.1>` is an example of what is called a longitudinal wave, because the displacement of the parts that make up the medium (the rings, in this case) takes place along the same spatial dimension along which the wave travels (the horizontal direction, in the figure). The most important examples of longitudinal waves are sound waves, which work a bit like the longitudinal waves on the slinky: a region of air (or some other medium) is compressed, and as it expands it pushes on a neighboring region, causing it to compress, and passing the disturbance along. In the process, regions of rarefaction (where the density drops below its average value) are typically produced, alongside the regions of compression (increased density).

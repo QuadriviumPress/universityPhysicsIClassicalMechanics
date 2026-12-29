@@ -543,6 +543,7 @@ A small object is placed at the top of a smooth (frictionless) dome shaped like 
 (b) How far away from the sphere does the object land?
 
 ![Object sliding on a hemispherical dome, panel (a)](../images/2024_09_14_9969b06773f10b6936e8g-197(1).jpg)
+
 (a)
 
 :::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-197.jpg
