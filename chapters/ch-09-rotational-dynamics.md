@@ -779,6 +779,7 @@ A very light, inextensible string is wrapped around a cylindrical spool. The end
 A $20-\mathrm{kg}$ plank of length $l=4 \mathrm{~m}$ is supported at both ends as shown in the figure. A $60-\mathrm{kg}$ man is standing a distance $l / 3$ from the right end of the plank.
 
 ![Plank supported at both ends with a man standing on it](../images/2024_09_14_9969b06773f10b6936e8g-237.jpg)
+
 (a) Draw an extended free-body diagram for the plank. Try to get the scale of the forces at least qualitatively right.\
 (b) Find the upwards force on the plank exerted by each of the two supports.
 ```

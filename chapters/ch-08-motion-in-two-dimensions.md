@@ -774,6 +774,7 @@ A pitcher throws a fastball horizontally at a speed of $42 \mathrm{~m} / \mathrm
 Two blocks are connected by a massless string threaded over a massless, frictionless pulley, as shown in the picture. The mass of block 1 is 2 kg and the mass of block 2 is 1.5 kg . The angle of the incline is 30 degrees. There is friction between the block and the inclined surface.
 
 ![Two blocks connected by a pulley on an inclined plane](../images/2024_09_14_9969b06773f10b6936e8g-204.jpg)
+
 (a) Start by assuming that the coefficient of static friction is strong enough to keep the system from moving, and draw free-body diagrams for the two blocks. Try to get all the forces approximately to scale. (The following questions may be helpful.)\
 (b) If the system is not moving, what is the magnitude of the tension?\
 (c) What is the magnitude of the normal force?\
@@ -812,8 +813,10 @@ A child is dragging a 2 kg sled through a flat patch of snow (coefficient of kin
 :label: ch-8-problem-5
 :enumerator: 8.5
 
-A man is swinging an object, attached to a string, in a circle over his head (see the sketches).\
+A man is swinging an object, attached to a string, in a circle over his head (see the sketches).
+
 ![Man swinging an object on a string in a circle](../images/2024_09_14_9969b06773f10b6936e8g-205.jpg)
+
 (a) Draw a free-body diagram for the object. Notice the string is not drawn horizontal in the \"side view\" diagram above. Why is that?\
 (b) If the mass of the object is 1 kg , what is the vertical component of the tension?\
 (c) If the object makes 3 turns per second, and the radius of the circle (as seen in the top view) is 0.8 m , what is the centripetal acceleration of the object?\

@@ -362,6 +362,7 @@ The graphs for this motion are shown earlier in the chapter, in {numref}`Figure 
 You get on your bicycle and ride it with a constant acceleration of $0.5 \mathrm{~m} / \mathrm{s}^{2}$ for 20 s . After that, you continue riding at a constant velocity for a distance of 200 m . Finally, you slow to a stop, with a constant acceleration, over a distance of 20 m .
 
 ![Bicycle trip with constant acceleration segments](../images/2024_09_14_9969b06773f10b6936e8g-066.jpg)
+
 (a) How far did you travel while you were accelerating at $0.5 \mathrm{~m} / \mathrm{s}^{2}$, and what was your velocity at the end of that interval?\
 (b) After that, how long did it take you to cover the next 200 m ?\
 (c) What was your acceleration while you were slowing down to a stop, and how long did it take you to come to a stop?\
