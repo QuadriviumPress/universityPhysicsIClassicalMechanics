@@ -29,6 +29,6 @@ npm run check
 
 ## Presentation gap
 
-Chapters 4–7 use `{exercise}` for the end-of-chapter problems, with `ch-N-problem-M` labels and an `:enumerator:` of `N.M`. Keep those labels, since they are published link targets. Chapters 1–3 and 9–13 still use `### Problem M` headings, and chapter 8 has run-in "Problem M" paragraphs. Convert them the same way, but keep `### Other questions` in chapter 13 as a heading outside the exercises.
+End-of-chapter problems use `{exercise}` with `ch-N-problem-M` labels and an `:enumerator:` of `N.M`. Keep those labels, since they are published link targets. Prose links keep the source's wording, such as "Problem 1 from Chapter 3". `### Other questions` in chapter 13 is a heading outside the exercises.
 
 The source supplies no answers to these problems, so do not add empty `{solution}` dropdowns. The `### Solution` headings belong to the worked examples. Keep those examples as visible, numbered sections, because the text cites their numbers.
