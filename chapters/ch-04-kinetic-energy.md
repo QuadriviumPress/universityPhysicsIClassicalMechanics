@@ -36,7 +36,7 @@ For a system of particles, we will treat kinetic energy as an additive quantity,
 
 To gain some further insights into the concept of kinetic energy, and the ways in which it is different from momentum, it is useful to look at it in the same setting in which we \"discovered\" momentum, namely, one-dimensional collisions in an isolated system. If we look again at the collision represented in Figure 1 of {ref}`Chapter 3 <ch-3>`, reproduced below,
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-088.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-088.avif
 :label: fig-4.1
 :alt: Elastic collision in an isolated system. (.)
 Elastic collision in an isolated system. ({numref}`Figure %s <fig-3.1>`.)\
@@ -55,7 +55,7 @@ In words, we find that, in this collision, the final value of the total kinetic 
 
 This belief may be reinforced if we look next at the collision depicted in Figure 2 of {ref}`Chapter 3 <ch-3>`, again reproduced below. Recall I pointed out back then that we can think of this as being really the same collision as depicted in {numref}`Figure %s <fig-3.1>`, only looked at from another frame of reference (one moving initially to the right at $1 \mathrm{~m} / \mathrm{s}$ ). We will have more to say about how to transform quantities from a frame of reference to another by the end of the chapter.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-089.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-089.avif
 :label: fig-4.2
 :alt: Another elastic collision, equivalent to the one in Figure 1 as seen from another reference frame. (.)
 Another elastic collision, equivalent to the one in Figure 1 as seen from another reference frame. ({numref}`Figure %s <fig-3.2>`.)
@@ -66,7 +66,7 @@ from the values we had in the previous example, but note that once again the tot
 
 Things are, however, very different when we consider the third collision example shown in {ref}`Chapter 3 <ch-3>` , namely, the one where the two objects are stuck together after the collision.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-090.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-090.avif
 :label: fig-4.3
 :alt: A totally inelastic collision. (.)
 A totally inelastic collision. ({numref}`Figure %s <fig-3.3>`.)
@@ -155,7 +155,7 @@ e=-\frac{v_{12, f}}{v_{12, i}}=-\frac{v_{2 f}-v_{1 f}}{v_{2 i}-v_{1 i}}
 
 For an elastic collision, $e=1$, as required by {numref}`Eq. %s <eq-4.4>`. For a totally inelastic collision, like the one depicted in Fig. 3, $e=0$. For a collision that is inelastic, but not totally inelastic, $e$ will have some value in between these two extremes. This knowledge can be used to \"design\" inelastic collisions (for homework problems, for instance!): just pick a value for $e$, between 0 and 1, in {numref}`Eq. %s <eq-4.9>`, and combine this equation with the conservation of momentum requirement {eq}`eq-4.5`. The two equations then allow you to calculate the final velocities for any values of $m_{1}, m_{2}$, and the initial velocities. {numref}`Figure %s <fig-4.4>` below, for example, shows what the collision in {numref}`Figure %s <fig-4.1>` would have been like, if the coefficient of restitution had been 0.6 instead of 1 . You can check, by solving {eq}`eq-4.5` and {eq}`eq-4.9` together, and using the initial velocities, that $v_{1 f}=-1 / 15 \mathrm{~m} / \mathrm{s}=-0.0667 \mathrm{~m} / \mathrm{s}$, and $v_{2 f}=8 / 15 \mathrm{~m} / \mathrm{s}$ $=0.533 \mathrm{~m} / \mathrm{s}$.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-093.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-093.avif
 :label: fig-4.4
 :alt: An e=0.6 collision between objects with the same inertias and initial velocities as in Figure 1.
 An $e=0.6$ collision between objects with the same inertias and initial velocities as in Figure 1.
@@ -170,7 +170,7 @@ An extreme example of a situation with $e>0$ is an explosive separation, which i
 
 {numref}`Figure %s <fig-4.5>` shows how the total kinetic energy varies with time, for the two objects shown colliding in {numref}`Figure %s <fig-4.1>`, depending on the details of the collision, namely, on the value of $e$. The three curves shown cover the elastic case, $e=1$ ({numref}`Figure %s <fig-4.1>`), the totally inelastic case, $e=0$ ({numref}`Figure %s <fig-4.3>`), and the inelastic case with $e=0.6$ of {numref}`Figure %s <fig-4.4>`. Recall that the total momentum is conserved in all three cases.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-094.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-094.avif
 :label: fig-4.5
 :alt: The total kinetic energy as a function of time for the collisions shown in Figures 1, 3 and 4, respectively.
 The total kinetic energy as a function of time for the collisions shown in Figures 1, 3 and 4, respectively.

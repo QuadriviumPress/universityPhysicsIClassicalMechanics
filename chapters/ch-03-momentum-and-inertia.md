@@ -23,7 +23,7 @@ when two identical objects (presumably, therefore, having the same inertia) coll
 
 But what if the objects colliding have different inertias? We expect that the change in their velocities as a result of the collision will be different: the velocity of the object with the largest inertia will not change very much, and conversely, the change in the velocity of the object with the smallest inertia will be comparatively larger. A velocity vs. time graph for the two objects might look somewhat like the one sketched in {numref}`Fig. %s <fig-3.1>`.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-070.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-070.avif
 :label: fig-3.1
 :alt: An example of a velocity vs. time graph for a collision of two objects with different inertias.
 An example of a velocity vs. time graph for a collision of two objects with different inertias.
@@ -36,7 +36,7 @@ reliable, repeatable measure? Will it work for any kind of collision (within rea
 
 To begin with, we have reason to expect that it does not matter whether we shoot object 1 towards object 2 or object 2 towards object 1, because we learned in the previous chapter that only relative motion is detectable, and the relative motion is the same in both cases. Consider, for instance, what the collision in {numref}`Figure %s <fig-3.1>` appears like to a hypothetical observer moving along with object 1, at 1 $\mathrm{m} / \mathrm{s}$. To him, object 1 appears to be at rest, and it is object 2 that is coming towards him, with a velocity of $-1 \mathrm{~m} / \mathrm{s}$. To see what the outcome of the collision looks like to him, just add the same $-1 \mathrm{~m} / \mathrm{s}$ to the final velocities we obtained before: object 1 will end up moving at $v_{1 f}=-4 / 3 \mathrm{~m} / \mathrm{s}$, and object 2 would move at $v_{2 f}=-1 / 3 \mathrm{~m} / \mathrm{s}$, and we would have a situation like the one shown in {numref}`Figure %s <fig-3.2>`, where both curves have simply been shifted down by $1 \mathrm{~m} / \mathrm{s}$ :
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-071.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-071.avif
 :label: fig-3.2
 :alt: Another example (really the same collision as in Figure 1, only as seen by an observer initially moving to the right at 1 ~m / s).
 Another example (really the same collision as in Figure 1, only as seen by an observer initially moving to the right at $1 \mathrm{~m} / \mathrm{s})$.
@@ -51,7 +51,7 @@ Perhaps the most surprising result of our experiments would be the following: im
 
 Now the two objects end up moving together to the right, fairly slowly: $v_{1 f}=v_{2 f}=1 / 3 \mathrm{~m} / \mathrm{s}$. The velocity changes are $\Delta v_{1}=-2 / 3 \mathrm{~m} / \mathrm{s}$ and $\Delta v_{2}=1 / 3 \mathrm{~m} / \mathrm{s}$, both of which are different from what they were before, in Figs. 3.1 and 3.2: yet, the ratio $\Delta v_{2} / \Delta v_{1}$ is still equal to $-1 / 2$, just as in all the previous cases.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-072.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-072.avif
 :label: fig-3.3
 :alt: What would happen if the objects in Figure 1 became stuck together when they collided.
 What would happen if the objects in Figure 1 became stuck together when they collided.
@@ -214,7 +214,7 @@ $$\begin{gathered}
 
 Figure 4 shows that this simple prescription does result in motion with constant velocity for the center of mass (the green straight line), even though the $x$-vs- $t$ curves of the two objects themselves look relatively complicated. (Please check it out! Take a ruler to {numref}`Fig. %s <fig-3.4>` and verify that the center of mass is, at every instant, where it is supposed to be.)
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-078.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-078.avif
 :label: fig-3.4
 :alt: Position vs. time graph for the objects colliding in Figure 1. The green line shows the position of the center of mass as a function of time.
 Position vs. time graph for the objects colliding in Figure 1. The green line shows the position of the center of mass as a function of time.
@@ -278,7 +278,7 @@ The graph shows a collision between two carts (possibly equipped with magnets so
 (f) For the system consisting of the two carts, what is its initial (total) momentum? What is its final momentum?\
 (g) Imagine now that one of the magnets is reversed, so when the carts collide they stick to each other. What would then be the final momentum of the system? What would be its final velocity?
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-081.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-081.avif
 :label: fig-3.5
 :alt: A collision between two carts.
 A collision between two carts.
@@ -430,7 +430,7 @@ This figure shows the position vs. time graph for two objects before and after t
 (a) What are the velocities of the two objects before and after the collision? (Hint: you will get a more accurate result if you choose the initial and final times where the lines go exactly through a point on the grid shown.)\
 (b) Given the result in (a), what is the ratio of the inertias of the two objects?
 
-![Position versus time graph for two objects before and after collision](../images/2024_09_14_9969b06773f10b6936e8g-085.jpg)
+![Position versus time graph for two objects before and after collision](../images/2024_09_14_9969b06773f10b6936e8g-085.avif)
 ```
 
 ```{exercise}

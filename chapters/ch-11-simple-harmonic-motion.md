@@ -11,7 +11,7 @@ label: ch-11
 
 It is probably not an exaggeration to suggest that we are all introduced to oscillatory motion from our first moments of life. Babies, it seems, are constantly rocked to sleep, in many cases using devices, such as cradles and rocking chairs, that exemplify the kind of mechanical oscillator with which this chapter is concerned. And then, of course, there are swings, which function essentially like the pendulum depicted below.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-271.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-271.avif
 :label: fig-11.1
 :alt: A simple pendulum. In (a), the equilibrium position, the tension and gravity forces balance out. In (b), they combine to produce a restoring force (in blue) pointing back towards equilibrium. In (c), the bob is passing through equilibrium and the net force on it at that instant is again zero, but its momentum keeps it going. At (d) we have the mirror image of (b).
 A simple pendulum. In (a), the equilibrium position, the tension and gravity forces balance out. In (b), they combine to produce a restoring force (in blue) pointing back towards equilibrium. In (c), the bob is passing through equilibrium and the net force on it at that instant is again zero, but its momentum keeps it going. At (d) we have the mirror image of (b).
@@ -51,7 +51,7 @@ We are familiar with this from Hooke's \"law\" for an ideal spring (see {ref}`Ch
 
 What this second property means is that, for instance, with reference to {numref}`Fig. %s <fig-11.2>`, you can displace the mass a distance $A$, or $A / 2$, or $A / 3$, or whatever you choose, and the period (and frequency) of the resulting oscillations will be the same regardless. (This means, actually, that if you displace it farther it has to end up moving faster, to cover the larger distance in the same time.)
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-273.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-273.avif
 :label: fig-11.2
 :alt: A mass attached to a spring and sliding on a frictionless surface. Figure (a) shows the spring in its relaxed state (the "equilibrium" position for the mass, at coordinate x0 ). If displaced from equilibrium a distance A and released (b), the mass will perform simple harmonic oscillations with amplitude A.
 A mass attached to a spring and sliding on a frictionless surface. Figure (a) shows the spring in its relaxed state (the \"equilibrium\" position for the mass, at coordinate $x_{0}$ ). If displaced from equilibrium a distance $A$ and released (b), the mass will perform simple harmonic oscillations with amplitude $A$.
@@ -75,7 +75,7 @@ where the quantity $\omega$, known as the oscillator's angular frequency, is giv
 
 Here, $k$ is the spring constant, and $m$ the mass of the object (remember the spring is assumed to be massless). I will prove that {numref}`Eq. %s <eq-11.3>`, together with {eq}`eq-11.4`, satisfy Newton's second law of motion for this system in a moment; first, however, I need to say a couple of things about $\omega$. You'll recall that we have used this symbol before, in {ref}`Chapter 9 <ch-9>`, to represent the angular velocity of a particle moving in a circle (or, more generally, of any rotating object). Why bring it up again now for an apparently completely different purpose?
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-274.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-274.avif
 :label: fig-11.3
 :alt: A particle moving on a circle with constant angular velocity omega. Assuming theta=0 at t=0, we have theta=omega t, and therefore the particle's x coordinate is given by the function x(t)=R cos (omega t). This means the corresponding point on the x axis (the red dot) performs simple harmonic motion with angular frequency omega as the particle rotates.
 A particle moving on a circle with constant angular velocity $\omega$. Assuming $\theta=0$ at $t=0$, we have $\theta=\omega t$, and therefore the particle's $x$ coordinate is given by the function $x(t)=R \cos (\omega t)$. This means the corresponding point on the $x$ axis (the red dot) performs simple harmonic motion with angular frequency $\omega$ as the particle rotates.
@@ -126,7 +126,7 @@ The expression {eq}`eq-11.4` for $\omega$ is typical of what we find for many di
 
 The position, velocity and acceleration graphs for the motion {eq}`eq-11.3` are shown in {numref}`Fig. %s <fig-11.4>` below. You may want to pay attention to some of their main features. For instance, the position and the velocity are what we call \" $90^{\circ}$ out of phase\": one is maximum (or minimum) when the other one is zero. The acceleration, on the other hand, is \" $180^{\circ}$ out of phase\" (that is to say, in complete opposition) with the position. As a result of that, all combinations of signs for $a$ and $v$ are possible: the object may be moving to the right with positive or negative acceleration (depending on which side of the origin it's on), and likewise when it is moving to the left.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-276.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-276.avif
 :label: fig-11.4
 :alt: Position, velocity and acceleration as a function of time for an object performing simple harmonic motion according to.
 Position, velocity and acceleration as a function of time for an object performing simple harmonic motion according to {numref}`Eq. %s <eq-11.3>`.
@@ -182,7 +182,7 @@ E_{s y s}=U^{s p r}+K=\frac{1}{2} k A^{2}=\frac{1}{2} m \omega^{2} A^{2}
 
 so the total energy of the system is constant (independent of time), at it should be, in the absence of dissipation. {numref}`Figure %s <fig-11.5>` shows how the potential and kinetic energies oscillate in opposition, so one is maximum whenever the other is minimum. It also shows that they oscillate twice as fast as the oscillator itself: for example, the potential energy is maximum both when the displacement is maximum (spring maximally stretched) and when it is minimum (spring maximally compressed). Similarly, the kinetic energy is maximum when the oscillator passes through the equilibrium position, regardless of whether it is moving to the left or to the right.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-278.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-278.avif
 :label: fig-11.5
 :alt: Kinetic (red), potential (blue) and total (black) energy for the oscillator shown in.
 Kinetic (red), potential (blue) and total (black) energy for the oscillator shown in {numref}`Fig. %s <fig-11.4>`.
@@ -207,7 +207,7 @@ F_{n e t}=-k\left(y-y_{0}\right)-m g=-k\left(y-y_{0}^{\prime}\right)--k\left(y_{
 
 This is a remarkable result, because the force of gravity has disappeared completely from the final expression. Basically, the system behaves as if it consisted of just a spring of constant $k$ with equilibrium length $l^{\prime}=l+y_{0}-y_{0}^{\prime}$, and no gravity. In other words, the only thing gravity does is to change the equilibrium position, so that if you now displace the mass, it will oscillate around $y_{0}^{\prime}$ instead of around $y_{0}$. The oscillation's period and frequency are the same as if the spring was horizontal.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-279.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-279.avif
 :label: fig-11.6
 :alt: (a) An ideal (massless) spring hanging from the ceiling, in its relaxed position. (b) With a mass m hanging from its end, the spring stretches to a new length lprime, so that k(lprime-l)=m g. (c) If the mass is now displaced from this equilibrium position (labeled y0prime in the figure) it will perform harmonic oscillations symmetrically around the point y0prime, with the same frequency as if the spring was horizontal.
 (a) An ideal (massless) spring hanging from the ceiling, in its relaxed position. (b) With a mass $m$ hanging from its end, the spring stretches to a new length $l^{\prime}$, so that $k\left(l^{\prime}-l\right)=m g$. (c) If the mass is now displaced from this equilibrium position (labeled $y_{0}^{\prime}$ in the figure) it will perform harmonic oscillations symmetrically around the point $y_{0}^{\prime}$, with the same frequency as if the spring was horizontal.
@@ -247,7 +247,7 @@ Besides masses on springs, pendulums are another example of a system that will e
 
 We could analyze the motion of the bob by using the general methods introduced in {ref}`Chapter 8 <ch-8>` to deal with motion in two dimensions - breaking down all the forces into components and applying $\vec{F}_{n e t}=m \vec{a}$ along two orthogonal directions-but this turns out to be complicated by the fact that both the direction of motion and the direction of the acceleration are constantly changing. Although, under the assumption of small oscillations, it turns out that simply using the vertical and horizontal directions is good enough, this is not immediately obvious, and arguably it is not the most pedagogical way to proceed.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-281.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-281.avif
 :label: fig-11.7
 :alt: A simple pendulum. The mass of the bob is m, the length of the string is l, and torques are calculated around the point of suspension O. The counterclockwise direction is taken as positive.
 A simple pendulum. The mass of the bob is $m$, the length of the string is $l$, and torques are calculated around the point of suspension O. The counterclockwise direction is taken as positive.
@@ -325,11 +325,11 @@ This depends only on the length of the pendulum, and remains constant even as th
 
 By a \"physical pendulum\" one means typically any pendulum-like device for which the moment of inertia is not given by the simple expression $I=m l^{2}$. This means that the mass is not concentrated into a single point-like particle a distance $l$ away from the point of suspension; rather, for example, the bob could have a size that is not negligible compared to $l$ (as in {numref}`Fig. %s <fig-11.1>`), or the \"string\" could have a substantial mass of its own - it could, for instance, be a chain, like in a playground swing, or a metal rod, as in most pendulum clocks.
 
-![Physical pendulum with distributed mass, panel (a)](../images/2024_09_14_9969b06773f10b6936e8g-283(1).jpg)
+![Physical pendulum with distributed mass, panel (a)](../images/2024_09_14_9969b06773f10b6936e8g-283(1).avif)
 
 (a)
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-283.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-283.avif
 :label: fig-11.8
 :alt: The "physical pendulum." Figure (a) shows an arbitrary distribution of mass, pivoted at point O, with center of mass at CM, oscillating under the restoring torque provided by gravity. Figure (b) shows the special case of a thin rod of length l pivoted at one end (the distance d=l / 2 in this case). In both cases, there is an additional force (not shown) acting at the pivot point, to balance gravity.
 The \"physical pendulum.\" Figure (a) shows an arbitrary distribution of mass, pivoted at point O, with center of mass at CM , oscillating under the restoring torque provided by gravity. Figure (b) shows the special case of a thin rod of length $l$ pivoted at one end (the distance $d=l / 2$ in this case). In both cases, there is an additional force (not shown) acting at the pivot point, to balance gravity.
@@ -393,7 +393,7 @@ Consider a block-spring system inside a box, as shown in the figure. The block i
 
 Suppose you pull the block 10 cm to the right and release it. The angular frequency of the oscillations is $30 \mathrm{rad} / \mathrm{s}$. Neglect friction between the block and the bottom of the box.
 
-![Block on a spring inside a horizontal box](../images/2024_09_14_9969b06773f10b6936e8g-286.jpg)
+![Block on a spring inside a horizontal box](../images/2024_09_14_9969b06773f10b6936e8g-286.avif)
 
 (a) What is the spring constant?\
 (b) What will be the amplitude of the oscillations?\
@@ -457,7 +457,7 @@ To get an accelerometer, we provide the box with some readout mechanism that can
 
 While working on the lab on torques, you notice that a meter stick suspended from the middle behaves a little like a pendulum, in that it performs very slow oscillations when you tilt it slightly. Intrigued, you notice that it is suspended by a simple loop of string tied in a knot at the top (see figure). You measure the period of the oscillations to be about 5 s , and the width of the stick to be about 2.5 cm .
 
-![Meter stick suspended as a physical pendulum](../images/2024_09_14_9969b06773f10b6936e8g-288.jpg)
+![Meter stick suspended as a physical pendulum](../images/2024_09_14_9969b06773f10b6936e8g-288.avif)
 
 (a) What does this tell you about the quantity $I / M$, where $M$ is the mass of the stick, and $I$ its moment of inertia around a certain point?\
 (b) What is the \"certain point\" mentioned in (a)?
@@ -467,7 +467,7 @@ While working on the lab on torques, you notice that a meter stick suspended fro
 
 As the picture below shows, the stick will behave like a physical pendulum, oscillating around the point of suspension O, which in this case is just next to the stick, where the knot is. As seen in the blown-up detail, if the width of the stick is $w$, the center of mass of the stick is located a distance $d=w / 2$ away from the point of suspension:
 
-![Physical pendulum, panel (a)](../images/2024_09_14_9969b06773f10b6936e8g-288(1).jpg)
+![Physical pendulum, panel (a)](../images/2024_09_14_9969b06773f10b6936e8g-288(1).avif)
 
 As shown in {ref}`Section 11.3.2 <sec-11.3.2>`, we have then
 
@@ -513,7 +513,7 @@ Continuing the process, we see that $A_{1}=A-x_{0}^{\prime}, A_{2}=A-3 x_{0}^{\p
 
 The figure shows an example of how this would go, for the following choice of parameters: period $T=1 \mathrm{~s}, \mu_{k}=0.1$, and $A=0.18 \mathrm{~m}$. Note that, since $x_{0}^{\prime}$ depends only on the ratio $\mathrm{m} / k=1 / \omega^{2}$, there is no need to specify $m$ and $k$ separately. We get $\omega=2 \pi / T=2 \pi \mathrm{rad} / \mathrm{s}, x_{0}^{\prime}=\mu_{k} \mathrm{~g} / \omega^{2}=0.0248 \mathrm{~m}$, and $\left(A / x_{0}^{\prime}+1\right) / 2=4.13$, which means that the motion will go on for 4 half-periods before stopping.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-291.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-291.avif
 :label: fig-11.9
 :alt: Damped oscillations.
 Damped oscillations.
@@ -535,15 +535,15 @@ Note: Just for the record, this is not the way dissipation in simple harmonic mo
 
 Suppose that you want to try and duplicate Cavendish's experiment to measure directly the gravitational force between two masses (and hence, indirectly, the value of $G$ ). You take two relatively small, identical objects, each of mass $m$, and attach them to the ends of a rod of length $l$ (let us say the mass of the rod is negligible, for simplicity), making a sort of dumbbell; then you suspend this from the ceiling, by the midpoint, using a nylon line.
 
-![Torsion balance setup, panel (a)](../images/2024_09_14_9969b06773f10b6936e8g-292(1).jpg)
+![Torsion balance setup, panel (a)](../images/2024_09_14_9969b06773f10b6936e8g-292(1).avif)
 
 (a)
 
-![Torsion balance setup, panel (b)](../images/2024_09_14_9969b06773f10b6936e8g-292(2).jpg)
+![Torsion balance setup, panel (b)](../images/2024_09_14_9969b06773f10b6936e8g-292(2).avif)
 
 (b)
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-292.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-292.avif
 :label: fig-11.10
 :alt: (a) Torsion balance. The extremes of the oscillation are drawn in black and gray, respectively. (b) The view from the top. The dashed line indicates the equilibrium position. (c) In the presence of two nearby large masses, the equilibrium position is tilted very slightly; the light blue lines in the background show the oscillation in the absence of the masses, for reference.
 (a) Torsion balance. The extremes of the oscillation are drawn in black and gray, respectively. (b) The view from the top. The dashed line indicates the equilibrium position. (c) In the presence of two nearby large masses, the equilibrium position is tilted very slightly; the light blue lines in the background show the oscillation in the absence of the masses, for reference.

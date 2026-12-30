@@ -78,7 +78,7 @@ This can also be expressed in terms of the vectors' magnitudes, $|\vec{A}|$ and 
 \vec{A} \cdot \vec{B}=|\vec{A}||\vec{B}| \cos \phi
 :::
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-157.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-157.avif
 :label: fig-7.1
 :alt: Illustrating the angle phi to be used when calculating the dot product of two vectors by the formula. One way to think of this formula is that you take the projection of vector A vector onto vector B vector (indicated here by the blue lines), which is equal to |A vector| cos phi, then multiply that by the length of B vector (or vice-versa, of course).
 Illustrating the angle $\phi$ to be used when calculating the dot product of two vectors by the formula {eq}`eq-7.7`. One way to think of this formula is that you take the projection of vector $\vec{A}$ onto vector $\vec{B}$ (indicated here by the blue lines), which is equal to $|\vec{A}| \cos \phi$, then multiply that by the length of $\vec{B}$ (or vice-versa, of course).
@@ -148,7 +148,7 @@ First, it seems that it is essential to the notion of work that one should multi
 
 This is not necessarily a problem in the case of a rigid object which is not doing anything funny, just moving as a whole so that every part has the same displacement, because then the displacement of the center of mass would simply stand for the displacement of any point at which an external force might actually be applied. But for many deformable systems, this would not be case. In fact, for such systems one can usually show that $F_{\text {ext,net }} \Delta x_{c m}$ is actually not the work done on the system by the net external force. A simple example of such a system is shown below, in {numref}`Figure %s <fig-7.2>`.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-160.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-160.avif
 :label: fig-7.2
 :alt: A system of two blocks connected by a spring. A constant external force, F vectorh, 2c, is applied to the block on the right. Initially the spring is relaxed, but as soon as block 2 starts to move it stretches, pulling back on block 2 and pulling forward on block 1. Because of the stretching of the spring, the displacements delta x1, delta xc m and delta x2 are all different, and the work done by the external force, Fh, 2c delta x2, is different from the "center of mass work" Fh, 2c delta xc m.
 A system of two blocks connected by a spring. A constant external force, $\vec{F}_{h, 2}^{c}$, is applied to the block on the right. Initially the spring is relaxed, but as soon as block 2 starts to move it stretches, pulling back on block 2 and pulling forward on block 1. Because of the stretching of the spring, the displacements $\Delta x_{1}, \Delta x_{c m}$ and $\Delta x_{2}$ are all different, and the work done by the external force, $F_{h, 2}^{c} \Delta x_{2}$, is different from the \"center of mass work\" $F_{h, 2}^{c} \Delta x_{c m}$.
@@ -243,7 +243,7 @@ F_{h, 2}^{c} \Delta x_{2} & =\Delta K_{c m}+\Delta K_{c o n v}+\Delta U^{s p r}
 
 As another example, imagine you throw a ball of mass $m$ upwards (see {numref}`Figure %s <fig-7.3>`, next page), and it reaches a maximum height $h$ above the point where your hand started to move. Let us define the system to be the ball and the earth, so the force exerted by your hand is an external force. Then you do work on the system during the throw, which in the figure is the interval, from A to B, during which your hand is on contact with the ball. The bar diagram on the side shows that some of this work goes into increasing the system's (gravitational) potential energy (because the\
 ball goes up a little while in contact with your hand), and the rest, which is typically most of it, goes into increasing the system's kinetic energy (in this case, just the ball's; the earth's kinetic energy does not change in any measurable way!).\
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-163.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-163.avif
 :label: fig-7.3
 :alt: Tossing a ball into the air. We consider the system formed by the ball and the earth. The force exerted by the hand (which is in contact with the ball from point A to point B ) is therefore an external force. The diagrams show the system's energy balance over three different intervals.
 Tossing a ball into the air. We consider the system formed by the ball and the earth. The force exerted by the hand (which is in contact with the ball from point A to point B ) is therefore an external force. The diagrams show the system's energy balance over three different intervals.
@@ -267,7 +267,7 @@ Just as for the earlier energy diagrams, the picture we get will be different, e
 
 As you can see, during the throw the hand does positive work, whereas gravity does a comparatively small amount of negative work, and the change in kinetic energy is the sum of the two. For the longer interval from A to C (second diagram), gravity continues to do negative work until all the kinetic energy of the ball is gone. For the interval from C to B , the only external force is gravity, which now does positive work, equal to the increase in the ball's kinetic energy.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-165.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-165.avif
 :label: fig-7.4
 :alt: Work-energy balance diagrams for the same toss illustrated in, but now the system is taken to be the ball only.
 Work-energy balance diagrams for the same toss illustrated in {numref}`Fig. %s <fig-7.3>`, but now the system is taken to be the ball only.
@@ -288,7 +288,7 @@ The second observation is that the work done by an external force on a system do
 
 To see the idea, consider, for example, the situation in {numref}`Figure %s <fig-7.5>` below. This is essentially the same as {numref}`Figure %s <fig-6.2>`, which we analyzed in detail from the perspective of forces and accelerations in the previous chapter. Here I have broken it up into two systems. System A, outlined in blue, consists of block 1 and the surface on which it slides, and includes a dissipative interaction-namely, kinetic friction-between the block and the surface. The force doing work on this system is the tension force from the rope, $\vec{F}_{r, 1}^{t}$.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-166.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-166.avif
 :label: fig-7.5
 :alt: Block sliding on a surface, with friction, being pulled by a rope attached to a block falling under the action of gravity. The motion of this system was solved for in.
 Block sliding on a surface, with friction, being pulled by a rope attached to a block falling under the action of gravity. The motion of this system was solved for in {ref}`Section 6.3 <sec-6.3>`.
@@ -513,7 +513,7 @@ We can now put all this together to show that {numref}`Eq. %s <eq-7.20>` indeed 
 
 To plot all this as energy bars, if you do not have access to a very precise drawing program, you typically have to make some approximations. In this case, we see that $\Delta K_{2}=2 \Delta K_{1}$ (exactly), whereas $\Delta K_{1} \simeq 2 \Delta E_{\text {diss }}$, so we can use one box to represent $E_{\text {diss }}$, two boxes for $\Delta K_{1}$, three for $W_{\text {ext, } A}$, four for $\Delta K_{2}$, and so on. The result is shown in green in the picture below; the blue bars have been drawn more exactly to scale, and are shown for your information only.
 
-![Energy bar diagram for the work problem](../images/2024_09_14_9969b06773f10b6936e8g-173.jpg)
+![Energy bar diagram for the work problem](../images/2024_09_14_9969b06773f10b6936e8g-173.avif)
 
 (sec-7.7.3)=
 ### 7.7.3 Work, energy and the choice of system: non-dissipative case

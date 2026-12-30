@@ -43,7 +43,7 @@ Kinematics is the part of mechanics that deals with the mathematical description
 
 As stated in the previous section, we are initially interested only in describing the motion of a \"particle,\" which can be thought of as a mathematical point in space. (Later on we will see that, even for an extended object or system, it is often useful to consider the motion of a specific point that we call the system's center of mass.) A point in three dimensions can be located by giving three numbers, known as its Cartesian coordinates (or, more simply, its coordinates). In two dimensions, this works as shown in {numref}`Figure %s <fig-1.1>` below. As you can see, the coordinates of a point just tell us how to find it by first moving a certain distance $x$, from a previously-agreed origin, along a horizontal (or $x$ ) axis, and then a certain distance $y$ along a vertical (or $y$ ) axis. (Or, of course, you could equally well first move vertically and then horizontally.)
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-022.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-022.avif
 :label: fig-1.1
 :alt: The position vector, r vector, of a point, and its x and y components (the point's coordinates).
 The position vector, $\vec{r}$, of a point, and its $x$ and $y$ components (the point's coordinates).
@@ -61,7 +61,7 @@ For the first few chapters this semester, we are going to be primarily concerned
 The description of the motion that we are aiming for is to find a function of time, which we denote by $x(t)$, that gives us the point's position (that is to say, the value of $x$ ) for any value of the time parameter, $t$. (See {numref}`Eq. %s <eq-1.10>`, below, for an example.) Remember that $x$ stands for a number that can be positive or negative (depending on the side of the origin the point is on), and has dimensions of length, so when giving a numerical value for it you must always include the appropriate units (meters, centimeters, miles\...). Similarly, $t$ stands for the time elapsed since some more or less arbitrary \"origin of time,\" or time zero. Normally $t$ should always be positive, but in special cases it may make sense to consider negative times (think of how we count years: \"AD\" would correspond to \"positive\" and \"BC\" would correspond to negative - the difference being that there is actually no year zero!). Anyway, $t$ also is a number with dimensions, and must be reported with its appropriate\
 units: seconds, minutes, hours, etc.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-024.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-024.avif
 :label: fig-1.2
 :alt: A possible position vs. time graph for an object moving in one dimension.
 A possible position vs. time graph for an object moving in one dimension.
@@ -114,7 +114,7 @@ In two dimensions, we write the displacement as the vector
 
 The components of this vector are just the differences in the position coordinates of the two points involved; that is, $(\Delta \vec{r})_{x}$ (a subscript $x, y$, etc., is a standard way to represent the $x, y \ldots$ component of a vector) is equal to $x_{f}-x_{i}$, and similarly $(\Delta \vec{r})_{y}=y_{f}-y_{i}$.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-026.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-026.avif
 :label: fig-1.3
 :alt: The displacement vector for a particle that was initially at a point with position vector r vectori and ended up at a point with position vector r vectorf is the difference of the position vectors.
 The displacement vector for a particle that was initially at a point with position vector $\vec{r}_{i}$ and ended up at a point with position vector $\vec{r}_{f}$ is the difference of the position vectors.
@@ -169,7 +169,7 @@ average is taken over very short time intervals. Nevertheless, the fact is that 
 v=\lim _{\Delta t \rightarrow 0} \frac{\Delta x}{\Delta t}=\frac{d x}{d t}
 :::
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-028.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-028.avif
 :label: fig-1.4
 :alt: The slope of the green segment is the average velocity for the time interval delta t shown. As delta t becomes smaller, this approaches the slope of the tangent at the point (ti, xi)
 The slope of the green segment is the average velocity for the time interval $\Delta t$ shown. As $\Delta t$ becomes smaller, this approaches the slope of the tangent at the point $\left(t_{i}, x_{i}\right)$
@@ -221,7 +221,7 @@ For the most general case, a graphical method that is sometimes useful is the fo
 
 The idea involved is known in calculus as integration, and it goes as follows. Suppose that I break
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-030.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-030.avif
 :label: fig-1.5
 :alt: How to get the displacement from the area under the v-vs- t curve.
 How to get the displacement from the area under the $v$-vs- $t$ curve.\
@@ -278,7 +278,7 @@ The way we deal with all these situations is by introducing two reference frames
 with the river water, like a piece of driftwood that you could measure your progress relative to.)\
 In any case, graphically, this will look as in {numref}`Figure %s <fig-1.6>`, which I have drawn for the two-dimensional case because I think it makes it easier to visualize what's going on:
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-033.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-033.avif
 :label: fig-1.6
 :alt: Position vectors and coordinates of a point P in two different reference frames, A and B.
 Position vectors and coordinates of a point $P$ in two different reference frames, A and B .
@@ -347,7 +347,7 @@ I have rearranged the terms on the right-hand side to (hopefully) make it easier
 
 The result {eq}`eq-1.19` is just what we would have expected from the examples I mentioned at the beginning of this section, like rowing in a river or an airplane flying in the wind. For instance, for the airplane $\vec{v}_{B P}$ could be its \"airspeed\" (only it has to be a vector, so it would be more like its \"airvelocity\": that is, its velocity relative to the air around it), and $\vec{v}_{A B}$ would be the velocity of the air relative to the earth (the wind velocity, at the location of the airplane). In other words, A represents the earth frame of reference and B the air, or wind, frame of reference. Then, $\vec{v}_{A P}$ would be the \"true\" velocity of the airplane relative to the earth. You can see how it would be important to add these quantities as vectors, in general, by considering what happens when you fly in a cross wind, or try to row across a river, as in {numref}`Figure %s <fig-1.7>` below.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-035.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-035.avif
 :label: fig-1.7
 :alt: Rowing across a river. If you head "straight across" the river (with velocity vector v vectorR b in the moving frame of the river, which is flowing with velocity v vectorE R in the frame of the earth), your actual velocity relative to the shore will be the vector v vectorE b. This is an instance of, with frame A being E (the earth), frame B being R (the river), and "b" (for "boat") standing for the point P we are tracking.
 Rowing across a river. If you head \"straight across\" the river (with velocity vector $\vec{v}_{R b}$ in the moving frame of the river, which is flowing with velocity $\vec{v}_{E R}$ in the frame of the earth), your actual velocity relative to the shore will be the vector $\vec{v}_{E b}$. This is an instance of {numref}`Eq. %s <eq-1.19>`, with frame A being E (the earth), frame B being R (the river), and \"b\" (for \"boat\") standing for the point P we are tracking.
@@ -462,7 +462,7 @@ In SI units, $9 \mathrm{mph}=4.023 \mathrm{~m} / \mathrm{s}$, and $6 \mathrm{~mi
 
 \(d\) The graphs are shown below. Details on how to get them follow.
 
-![Position and velocity graphs for the problem](../images/2024_09_14_9969b06773f10b6936e8g-040.jpg)
+![Position and velocity graphs for the problem](../images/2024_09_14_9969b06773f10b6936e8g-040.avif)
 
 - First interval: from $t=0$ to $t=180 \mathrm{~s}$ ( 3 min , which is what it would take to cover half the distance to your friend's house at 9 mph ). The velocity is a constant $v=4.023 \mathrm{~m} / \mathrm{s}$. For the position graph, use {numref}`Eq. %s <eq-1.10>` with $x_{i}=0, t_{i}=0$ and $v=4.023 \mathrm{~m} / \mathrm{s}$.
 
@@ -506,7 +506,7 @@ I am going to solve this in the format that you will be required to use this sem
 
 To begin with, you must draw a sketch of the situation described in the problem, detailed enough to include all the relevant information you are given. Here is mine:
 
-![Sketches of Ann (labeled Alice) on the moving walkway and Becky on the floor, going out on the left and coming back on the right, with their velocities labeled](../images/2024_09_14_9969b06773f10b6936e8g-042(1).jpg)
+![Sketches of Ann (labeled Alice) on the moving walkway and Becky on the floor, going out on the left and coming back on the right, with their velocities labeled](../images/2024_09_14_9969b06773f10b6936e8g-042(1).avif)
 
 Left: going out. Right: coming back.
 
@@ -578,7 +578,7 @@ Part (e): You may find this a bit surprising, but if you think about it the expl
 :label: ch-1-problem-1
 :enumerator: 1.1
 
-![Position versus time graph of an object in motion](../images/2024_09_14_9969b06773f10b6936e8g-045.jpg)
+![Position versus time graph of an object in motion](../images/2024_09_14_9969b06773f10b6936e8g-045.avif)
 
 The above figure is the position (in meters) versus time (in seconds) graph of an object in motion. Only the segments between $t=1 \mathrm{~s}$ and $t=2 \mathrm{~s}$, and between $t=4 \mathrm{~s}$ and $t=5 \mathrm{~s}$, are straight lines. The peak of the curve is at $t=3 \mathrm{~s}, x=4 \mathrm{~m}$.
 
@@ -601,7 +601,7 @@ A particle is initially at $x_{i}=3 \mathrm{~m}, y_{i}=-5 \mathrm{~m}$, and afte
 (b) What are the components of the displacement vector?\
 (c) What are the magnitude and direction of the displacement vector? (You can specify the direction by the angle it makes with either the positive $x$ or the positive $y$ axis.)
 
-![Coordinate grid for drawing position and displacement vectors](../images/2024_09_14_9969b06773f10b6936e8g-046.jpg)
+![Coordinate grid for drawing position and displacement vectors](../images/2024_09_14_9969b06773f10b6936e8g-046.avif)
 ```
 
 ```{exercise}
@@ -619,7 +619,7 @@ The picture below shows the velocity versus time graph of the first 21 seconds o
 (a) Who is ahead at $t=10 \mathrm{~s}$, and by how much?\
 (b) Who passes the 100 m marker first?
 
-![Position versus time graph for two runners](../images/2024_09_14_9969b06773f10b6936e8g-046(1).jpg)
+![Position versus time graph for two runners](../images/2024_09_14_9969b06773f10b6936e8g-046(1).avif)
 ```
 
 ```{exercise}

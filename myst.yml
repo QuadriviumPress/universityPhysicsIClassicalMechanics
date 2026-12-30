@@ -24,6 +24,62 @@ project:
   license: CC-BY-SA-4.0
   open_access: true
   github: QuadriviumPress/universityPhysicsIClassicalMechanics
+  thumbnail: images/social-card.png
+  subject: Physics
+  # Bindery media configuration
+  plugins:
+    - node_modules/@quadriviumpress/myst-media/export.mjs
+  # End Bindery media configuration
+  error_rules:
+    - id: static-action-file-copied
+      severity: warn
+    - rule: link-resolves
+      severity: ignore
+      keys:
+        - "{http,https}://**"
+    - rule: doi-link-valid
+      severity: ignore
+  downloads:
+    - file: exports/university-physics-i-classical-mechanics.pdf
+      title: Download the book (PDF)
+      static: true
+    - file: exports/university-physics-i-classical-mechanics.docx
+      title: Download the book (Word)
+      static: true
+  exports:
+    - id: book
+      format: pdf+tex
+      template: ./templates/book
+      output: exports/university-physics-i-classical-mechanics.pdf
+      articles:
+        - file: preface.md
+          level: 0
+        - file: chapters/ch-01-reference-frames-displacement-and-velocity.md
+          level: 0
+        - file: chapters/ch-02-acceleration.md
+          level: 0
+        - file: chapters/ch-03-momentum-and-inertia.md
+          level: 0
+        - file: chapters/ch-04-kinetic-energy.md
+          level: 0
+        - file: chapters/ch-05-interactions-and-energy.md
+          level: 0
+        - file: chapters/ch-06-interactions-part-2-forces.md
+          level: 0
+        - file: chapters/ch-07-impulse-work-and-power.md
+          level: 0
+        - file: chapters/ch-08-motion-in-two-dimensions.md
+          level: 0
+        - file: chapters/ch-09-rotational-dynamics.md
+          level: 0
+        - file: chapters/ch-10-gravity.md
+          level: 0
+        - file: chapters/ch-11-simple-harmonic-motion.md
+          level: 0
+        - file: chapters/ch-12-waves-in-one-dimension.md
+          level: 0
+        - file: chapters/ch-13-thermodynamics.md
+          level: 0
   abbreviations:
     SI: International System of Units
     AU: astronomical unit
@@ -58,3 +114,10 @@ site:
   actions:
     - title: Original OER
       url: https://scholarworks.uark.edu/oer/3/
+  nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
+    - title: Sources & Attribution
+      url: /sources
+    - title: Contribute
+      url: https://github.com/QuadriviumPress/universityPhysicsIClassicalMechanics/issues/new?labels=correction

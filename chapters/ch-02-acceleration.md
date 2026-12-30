@@ -83,7 +83,7 @@ The way to do this \"from scratch,\" as it were, is to try to figure out what th
 
 Starting at $t=0$, and keeping an eye on the slope of the $x$-vs- $t$ curve, we can see that the velocity starts at zero or near zero and increases steadily for a while, until $t$ is a little bit more than 2 s (let us say, $t=2.2 \mathrm{~s}$ for definiteness). That would correspond to a period of positive acceleration, since $\Delta v$ would be positive for every $\Delta t$ in that range.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-054.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-054.avif
 :label: fig-2.1
 :alt: A possible position vs. time graph for an object whose acceleration changes with time.
 A possible position vs. time graph for an object whose acceleration changes with time.
@@ -96,11 +96,11 @@ Next, as we just look past $t=4 \mathrm{~s}$, something else interesting happens
 You can probably figure out on your own now what happens after $t=6 \mathrm{~s}$, reasoning as I did above, but you may also have noticed a pattern that makes this kind of analysis a lot easier. The acceleration (as those with a knowledge of calculus may have understood already), being proportional to the second derivative of the function $x(t)$ with respect to $t$, is directly related to the curvature of the $x$-vs- $t$ graph. As {numref}`Figure %s <fig-2.2>` below shows, if the graph is concave (sometimes\
 called \"concave upwards\"), the acceleration is positive, whereas it is negative whenever the graph is convex (or \"concave downwards\"). It is (instantly) zero at those points where the curvature changes (which you may know as inflection points), as well as over stretches of time when the $x$-vs- $t$ graph is a straight line (motion with constant velocity).
 
-![Position-time graph with positive acceleration](../images/2024_09_14_9969b06773f10b6936e8g-055(2).jpg)
+![Position-time graph with positive acceleration](../images/2024_09_14_9969b06773f10b6936e8g-055(2).avif)
 
 $a>0$
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-055.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-055.avif
 :label: fig-2.2
 :alt: What the x-vs- t curves look like for the different possible signs of the acceleration.
 What the $x$-vs- $t$ curves look like for the different possible signs of the acceleration.
@@ -108,7 +108,7 @@ What the $x$-vs- $t$ curves look like for the different possible signs of the ac
 
 $a<0$
 
-![Position-time graph with zero acceleration](../images/2024_09_14_9969b06773f10b6936e8g-055(1).jpg)
+![Position-time graph with zero acceleration](../images/2024_09_14_9969b06773f10b6936e8g-055(1).avif)
 
 $a=0$\
 
@@ -117,7 +117,7 @@ $a=0$\
 Notice that, in all these figures, the sign of $x$ or $v$ at any given time has nothing to do with the sign of $a$ at that same time. It is true that, for instance, a negative $a$, if sustained for a sufficiently long time, will eventually result in a negative $v$ (as happens, for instance, in {numref}`Fig. %s <fig-2.3>` over the interval from $t=1$ to $t=4 \mathrm{~s}$ ) but this may take a long time, depending on the size of $a$ and the initial value of $v$. The graphical clues to follow, instead, are: the acceleration is given by the slope of the tangent to the $v$-vs- $t$ curve, or the curvature of the $x$-vs- $t$ curve, as explained in {numref}`Fig. %s <fig-2.2>`; and the velocity is given by the slope of the tangent to the $x$-vs- $t$ curve.\
 (Note: To make the interpretation of {numref}`Figure %s <fig-2.3>` simpler, I have chosen the acceleration to be \"piecewise constant,\" that is to say, constant over extended time intervals and changing in value discontinuously from one interval to the next. This is physically unrealistic: in any real-life situation, the acceleration would be expected to change more or less smoothly from instant to instant. We will see examples of that later on, when we start looking at realistic models of collisions.)
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-056.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-056.avif
 :label: fig-2.3
 :alt: Sample position, velocity and acceleration vs. time graphs for motion with piecewise-constant acceleration.
 Sample position, velocity and acceleration vs. time graphs for motion with piecewise-constant acceleration.
@@ -168,7 +168,7 @@ As you can see from {numref}`Eq. %s <eq-2.5>`, for intervals during which the ac
 The observation that $v$-vs- $t$ is a straight line when the acceleration is constant provides us with a simple way to derive {numref}`Eq. %s <eq-2.7>`, when combined with the result (from the end of the previous chapter) that the displacement over a time interval $\Delta t$ equals the area under the $v$-vs- $t$ curve for that time interval. Indeed, consider the situation shown in {numref}`Figure %s <fig-2.4>`. The total area under the segment shown is equal to the area of a rectangle of base $\Delta t$ and height $v_{i}$, plus the area of a\
 triangle of base $\Delta t$ and height $v_{f}-v_{i}$. Since $v_{f}-v_{i}=a \Delta t$, simple geometry immediately yields {numref}`Eq. %s <eq-2.7>`, or its equivalent {eq}`eq-2.6`.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-058.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-058.avif
 :label: fig-2.4
 :alt: Graphical way to find the displacement for motion with constant acceleration.
 Graphical way to find the displacement for motion with constant acceleration.
@@ -363,7 +363,7 @@ The graphs for this motion are shown earlier in the chapter, in {numref}`Figure 
 
 You get on your bicycle and ride it with a constant acceleration of $0.5 \mathrm{~m} / \mathrm{s}^{2}$ for 20 s . After that, you continue riding at a constant velocity for a distance of 200 m . Finally, you slow to a stop, with a constant acceleration, over a distance of 20 m .
 
-![Bicycle trip with constant acceleration segments](../images/2024_09_14_9969b06773f10b6936e8g-066.jpg)
+![Bicycle trip with constant acceleration segments](../images/2024_09_14_9969b06773f10b6936e8g-066.avif)
 
 (a) How far did you travel while you were accelerating at $0.5 \mathrm{~m} / \mathrm{s}^{2}$, and what was your velocity at the end of that interval?\
 (b) After that, how long did it take you to cover the next 200 m ?\

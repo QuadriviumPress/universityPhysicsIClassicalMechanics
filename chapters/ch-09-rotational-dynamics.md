@@ -72,7 +72,7 @@ The way to do this, for a particle moving on a straight line, is to define $L$ a
 
 For a particle moving in a circle, the line of motion at any time is tangent to the circle, and so the distance between the line of motion and the center of the circle is just the radius $R$, so we recover the definition {numref}`Eq. %s <eq-9.4>`. For the general case, on the other hand, we have the situation shown in {numref}`Fig. %s <fig-9.1>`: if the instantaneous velocity of the particle is $\vec{v}$, and we draw the position vector of the particle, $\vec{r}$, with the point O as the origin, then the distance between O and the line of motion (sometimes also called the perpendicular distance between O and the particle) is given by $r \sin \theta$, where $\theta$ is the angle between the vectors $\vec{r}$ and $\vec{v}$.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-212.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-212.avif
 :label: fig-9.1
 :alt: For a particle moving on a straight line, the distance from the point O to the particle's line of motion (dashed line) is equal to r sin theta at every point in the trajectory (two possible points are shown in the figure). The distance is the length of the blue segment. The figure shows there is some freedom in choosing how the angle theta between r vector and v vector is to be measured, since the sine of theta is the same as the sine of pi-theta.
 For a particle moving on a straight line, the distance from the point $O$ to the particle's line of motion (dashed line) is equal to $r \sin \theta$ at every point in the trajectory (two possible points are shown in the figure). The distance is the length of the blue segment. The figure shows there is some freedom in choosing how the angle $\theta$ between $\vec{r}$ and $\vec{v}$ is to be measured, since the sine of $\theta$ is the same as the sine of $\pi-\theta$.
@@ -90,7 +90,7 @@ with the positive sign if the point O is to the left of the line of motion as th
 There are two very good things about the definition {eq}`eq-9.5`: the first one is that there is already in existence a mathematical operation between vectors, called the vector, or cross, product, according to which $|L|$, as defined by {eq}`eq-9.5`, would just be given by $|\vec{r} \times \vec{p}|$, where $\vec{r} \times \vec{p}$ is the cross product of $\vec{r}$ and $\vec{p}$; I will have a lot more to say about this in the next subsection. The second good\
 thing is that, with this definition, the angular momentum will be conserved in an important kind of process, namely, a collision that converts linear to rotational motion, as illustrated in {numref}`Fig. %s <fig-9.2>` below.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-213.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-213.avif
 :label: fig-9.2
 :alt: Collision between two particles, 1 and 2, of equal masses. Particle 2 is tied by a massless string to the point O. After the collision, particle 1 is at rest and particle 2 moves in the circle shown.
 Collision between two particles, 1 and 2, of equal masses. Particle 2 is tied by a massless string to the point O. After the collision, particle 1 is at rest and particle 2 moves in the circle shown.
@@ -103,7 +103,7 @@ All of the above means that angular momentum is conserved: before the collision 
 So we have found a situation in which linear motion is converted to circular motion while angular momentum, as defined by {numref}`Eq. %s <eq-9.5>`, is conserved, and this despite the presence of an external force. It is true that, in fact, we were able to solve for the final motion without making explicit use of conservation of angular momentum: we only had to invoke conservation of ordinary momentum for the short duration of the collision, and conservation of kinetic energy. But it is easy to generalize the problem depicted in {numref}`Figure %s <fig-9.2>` to one that cannot be solved by these methods, but can be solved if angular momentum is constant. Suppose that we replace particle 2 and the string by a\
 thin rod of mass $m$ and length $l$ pivoted at one end. What happens now when particle 1 strikes the rod?
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-214.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-214.avif
 :label: fig-9.3
 :alt: Collision between a particle initially moving with velocity v vector1 and a rod of length l pivoted at an endpoint. The particle strikes the rod perpendicularly, at the other end. After the collision, the particle is moving along the same line with velocity v vectorf, and the rod is rotating around the point O with an angular velocity omega.
 Collision between a particle initially moving with velocity $\vec{v}_{1}$ and a rod of length $l$ pivoted at an endpoint. The particle strikes the rod perpendicularly, at the other end. After the collision, the particle is moving along the same line with velocity $\vec{v}_{f}$, and the rod is rotating around the point O with an angular velocity $\omega$.
@@ -164,7 +164,7 @@ The specific direction of $\vec{A} \times \vec{B}$ depends on the relative orien
 \vec{A} \times \vec{B}=-\vec{B} \times \vec{A}
 :::
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-216.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-216.avif
 :label: fig-9.4
 :alt: The "right-hand rule" to determine the direction of the cross product. Line up the first vector with the fingers, and the second vector with the flat of the hand, and the thumb will point in the correct direction. In the first drawing, we are looking at the plane formed by A vector and B vector from above; in the second drawing, we are looking at the plane from below, and calculating B vector times A vector.
 The \"right-hand rule\" to determine the direction of the cross product. Line up the first vector with the fingers, and the second vector with the flat of the hand, and the thumb will point in the correct direction. In the first drawing, we are looking at the plane formed by $\vec{A}$ and $\vec{B}$ from above; in the second drawing, we are looking at the plane from below, and calculating $\vec{B} \times \vec{A}$.
@@ -191,7 +191,7 @@ product $\vec{r} \times \vec{v}$ will always point upwards, along the positive $
 |\vec{L}|=\left(m R^{2}\right) \frac{|\vec{v}|}{R}=I|\omega|
 :::
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-217.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-217.avif
 :label: fig-9.5
 :alt: A particle moving on a circle in the x-y plane. For the direction of rotation shown, the vectors L vector=m r vector times v vector and omega vector lie along the z axis, in the positive direction.
 A particle moving on a circle in the $x-y$ plane. For the direction of rotation shown, the vectors $\vec{L}=m \vec{r} \times \vec{v}$ and $\vec{\omega}$ lie along the $z$ axis, in the positive direction.
@@ -300,7 +300,7 @@ It goes without saying that all the torques and angular momenta need to be calcu
 
 The torque of a force around a point is basically a measure of how effective the force would be at causing a rotation around that point. Since $|\vec{r} \times \vec{F}|=r F \sin \theta$, you can see that it depends on three things: the magnitude of the force, the distance from the center of rotation to the point where the force is applied, and the angle at which the force is applied. All of this can be understood pretty well from {numref}`Figure %s <fig-9.6>` below, especially if you have ever had to use a wrench to tighten or loosen a bolt:
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-220.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-220.avif
 :label: fig-9.6
 :alt: The torque around the point O of each of the forces shown is a measure of how effective it is at causing the rod to turn around that point.
 The torque around the point O of each of the forces shown is a measure of how effective it is at causing the rod to turn around that point.
@@ -388,7 +388,7 @@ The way all this works is probably best illustrated with an example. {numref}`Fi
 
 The minimum number of forces needed to balance the system is four: the weight of the ladder (acting at the center of mass), a normal force from the ground, another normal force from the wall, and a force of static friction from the ground that prevents the ladder from slipping. In real life there should also be a force of static friction from the wall, pointing upwards (also to prevent slippage); and, of course, if there is a person on the ladder she will exert an additional force down on it (equal to her weight), applied at whatever point she is standing. I am not going to consider\
 any of these complications, just to keep the example simple, but they could be dealt with in exactly the same way.\
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-224.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-224.avif
 :label: fig-9.7
 :alt: A ladder leaning against a frictionless wall: sketch and extended free-body diagram.
 A ladder leaning against a frictionless wall: sketch and extended free-body diagram.
@@ -455,7 +455,7 @@ when the condition for rolling without slipping is satisfied:\
 At this point, the object will start rolling without slipping, and losing speed at a much slower rate.\
 The origin of the condition {eq}`eq-9.34` is fairly straightforward. You can imagine an object that is rolling without slipping as \"measuring the surface\" as it rolls (or vice-versa, the surface measuring the circumference of the object as its different points are pressed against it in succession). So, after it has completed a revolution ( $2 \pi$ radians), it should have literally \"covered\" a distance on the surface equal to $2 \pi R$, that is, advanced a distance $2 \pi R$. But the same has to be true, proportionately, for any rotation angle $\Delta \theta$ other that $2 \pi$ : since the length of the corresponding arc is $s=R|\Delta \theta|$, in a rotation over an angle $|\Delta \theta|$ the center of mass of the object must have advanced a distance $\left|\Delta x_{c m}\right|=s=R|\Delta \theta|$. Dividing by $\Delta t$ as $\Delta t \rightarrow 0$ then yields {numref}`Eq. %s <eq-9.34>`.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-226.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-226.avif
 :label: fig-9.8
 :alt: Left: illustrating the rolling without slipping condition. The cyan line on the surface has the same length as the cyan-colored arc, and will be the distance traveled by the disk when it has turned through an angle theta. Right: velocities for four points on the edge of the disk. The pink arrows are the velocities in the center of mass frame. In the Earth reference frame, the velocity of the center of mass, v vectorc m, in green, has to be added to each of them. The resultant is shown in blue for two of them.
 Left: illustrating the rolling without slipping condition. The cyan line on the surface has the same length as the cyan-colored arc, and will be the distance traveled by the disk when it has turned through an angle $\theta$. Right: velocities for four points on the edge of the disk. The pink arrows are the velocities in the center of mass frame. In the Earth reference frame, the velocity of the center of mass, $\vec{v}_{c m}$, in green, has to be added to each of them. The resultant is shown in blue for two of them.
@@ -467,7 +467,7 @@ In fact, we could use {numref}`Eq. %s <eq-9.14>` to find the velocity of any poi
 contact with the surface have zero instantaneous velocity. This means that, even if there was a force acting on the object at that point (such as the force of static friction), it would do no work, since the instantaneous power $F v$ for a force applied there would always be equal to zero.
 
 We do not actually need the force of static friction to keep an object rolling on a flat surface (as I mentioned above, the motion could in principle go on \"unforced\" forever), but things are different on an inclined plane. {numref}`Fig. %s <fig-9.9>` shows an object rolling down an inclined plane, and the corresponding extended free-body diagram.\
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-227.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-227.avif
 :label: fig-9.9
 :alt: An object rolling down an inclined plane, and the extended free-body diagram. Note that neither gravity (applied at the CM) nor the normal force (whose line of action passes through the CM) exert a torque around the center of mass; only the force of static friction, F vectors, does.
 An object rolling down an inclined plane, and the extended free-body diagram. Note that neither gravity (applied at the CM) nor the normal force (whose line of action passes through the CM) exert a torque around the center of mass; only the force of static friction, $\vec{F}^{s}$, does.
@@ -600,7 +600,7 @@ The first couple of additional examples in this section show you have to set up 
 
 Consider an accelerating bicycle. The rider exerts a torque on the pedals, which is transmitted to the rear wheel by the chain (possibly amplified by the gears, etc). How does this \"drive\" torque on the rear wheel (call it $\tau_{d}$ ) relate to the final acceleration of the center of mass of the bicycle?
 
-![Accelerating bicycle with drive torque on the rear wheel](../images/2024_09_14_9969b06773f10b6936e8g-231.jpg)
+![Accelerating bicycle with drive torque on the rear wheel](../images/2024_09_14_9969b06773f10b6936e8g-231.avif)
 
 (ch-9-solution)=
 ### Solution
@@ -661,7 +661,7 @@ Consider again the setup illustrated in {numref}`Figure %s <fig-6.2>`, but now a
 
 The figure below shows the setup, plus free-body diagrams for the two blocks (the vertical forces on block 1 have been left out to avoid cluttering the figure, since they are not relevant here), and an extended free-body diagram for the pulley. (You can see from the pulley diagram that there has to be another force acting on it, to balance the two forces shown. This would be a contact force at the axle, directed upwards and to the left. If this was a statics problem, I would have to include it, but since it does not exert a torque around the axis of rotation, it does not contribute to the dynamics of the system, so I have left it out as well.)
 
-![Atwood machine with pulley and free-body diagrams](../images/2024_09_14_9969b06773f10b6936e8g-233.jpg)
+![Atwood machine with pulley and free-body diagrams](../images/2024_09_14_9969b06773f10b6936e8g-233.avif)
 
 The key new feature of this problem is that the tension on the string has to have different values on either side of the pulley, because there has to be a net torque on the pulley. Hence, the leftward force on the pulley $\left(F_{r, p l}^{t}\right)$ has to be smaller than the downward force $\left(F_{r, p d}^{t}\right)$.
 
@@ -778,7 +778,7 @@ A very light, inextensible string is wrapped around a cylindrical spool. The end
 
 A $20-\mathrm{kg}$ plank of length $l=4 \mathrm{~m}$ is supported at both ends as shown in the figure. A $60-\mathrm{kg}$ man is standing a distance $l / 3$ from the right end of the plank.
 
-![Plank supported at both ends with a man standing on it](../images/2024_09_14_9969b06773f10b6936e8g-237.jpg)
+![Plank supported at both ends with a man standing on it](../images/2024_09_14_9969b06773f10b6936e8g-237.avif)
 
 (a) Draw an extended free-body diagram for the plank. Try to get the scale of the forces at least qualitatively right.\
 (b) Find the upwards force on the plank exerted by each of the two supports.

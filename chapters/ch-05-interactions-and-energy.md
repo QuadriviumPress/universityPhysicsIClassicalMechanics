@@ -60,7 +60,7 @@ This is a statement of conservation of energy under the gravitational interactio
 
 {numref}`Figure %s <fig-5.1>` shows how the kinetic and potential energies of an object thrown straight up change with time. To calculate $K$ I have used the equation $v=v_{i}-g t$ (taking $t_{i}=0$ ); to calculate $U^{G}=m g y$, I have used $y=y_{i}+v_{i} t-\frac{1}{2} g t^{2}$. I have arbitrarily assumed that the object has a mass of 1 kg and an initial velocity of $2 \mathrm{~m} / \mathrm{s}$, and it is thrown from an initial height of 0.5 m above the ground. Note how the change in potential energy exactly mirrors the change in kinetic energy (so $\Delta U^{G}=-\Delta K$, as indicated by {numref}`Eq. %s <eq-5.1>`), and the total mechanical energy remains equal to its initial value of 6.9 J throughout.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-109.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-109.avif
 :label: fig-5.1
 :alt: Potential and kinetic energy as a function of time for a system consisting of the earth and a 1-kg object sent upwards with vi=2 ~m / s from a height of 0.5 m.
 Potential and kinetic energy as a function of time for a system consisting of the earth and a 1-kg object sent upwards with $v_{i}=2 \mathrm{~m} / \mathrm{s}$ from a height of 0.5 m .
@@ -102,7 +102,7 @@ As a result of the collision, the spring compresses and undergoes \"half a cycle
 
 (don't worry, all this will make a lot more sense after we get to {ref}`Chapter 11 <ch-11>` on simple harmonic motion, I promise!). After $t=t_{c}+\pi / \omega$, the interaction is over, and $K$ and $U$ go back to their initial values.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-111.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-111.avif
 :label: fig-5.2
 :alt: Potential and kinetic energy as a function of time for a system of two carts colliding and compressing a spring in the process.
 Potential and kinetic energy as a function of time for a system of two carts colliding and compressing a spring in the process.
@@ -124,7 +124,7 @@ Generally speaking, then, we can identify a large class of problems where a \"sm
 
 dimension, then, we have a situation where, once the initial conditions (the particle's initial position and velocity) are known, the motion of the particle can be completely determined from the function $U(x)$, where $x$ is the particle's position at any given time. This can be done, using calculus, essentially by the method illustrated in Example 5.6.3 at the end of this chapter (namely, let $v= \pm \sqrt{2 m(E-U(x))}$ and solve the resulting differential equation); but it is also possible to get some pretty valuable insights into the particle's motion without using any calculus at all, through a mostly graphical approach that I would like to show you next.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-113.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-113.avif
 :label: fig-5.3
 :alt: A hypothetical potential energy curve for a particle in one dimension. The horizontal red line shows the total mechanical energy under the assumption that the particle starts out at x=-2 ~m with Ki=8 ~J. The green line assumes the particle starts instead from rest at x=1 ~m.
 A hypothetical potential energy curve for a particle in one dimension. The horizontal red line shows the total mechanical energy under the assumption that the particle starts out at $x=-2 \mathrm{~m}$ with $K_{i}=8 \mathrm{~J}$. The green line assumes the particle starts instead from rest at $x=1 \mathrm{~m}$.
@@ -194,7 +194,7 @@ K+U+E_{\text {source }}+E_{\text {diss }}=\mathrm{constant}
 
 where $K$ is the total, macroscopic, kinetic energy; $U$ the sum of all the applicable potential energies associated with the system's internal interactions; $E_{\text {source }}$ is any kind of internal energy (such as chemical energy) that is not described by a potential energy function, but can increase the system's mechanical energy; and $E_{\text {diss }}$ stands for the contents of the \"dissipated energy reservoir\" - typically thermal energy. As with the potential energy $U$, the absolute value of $E_{\text {source }}$ and $E_{\text {diss }}$ does not (usually) really matter: all we are interested in is how much they change in the course of the process under consideration.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-118.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-118.avif
 :label: fig-5.4
 :alt: Energy bar diagrams for a system formed by the earth and a ball thrown downwards. (a) As the ball leaves the hand. (b) Just before it hits the ground. (c) During the collision, at the time of maximum compression. (d) At the top of the first bounce. The total number of energy "units" is the same in all the diagrams, as required by the principle of conservation of energy. From the diagrams you can tell that the coefficient of restitution e=square root of 7 / 9.
 Energy bar diagrams for a system formed by the earth and a ball thrown downwards. (a) As the ball leaves the hand. (b) Just before it hits the ground. (c) During the collision, at the time of maximum compression. (d) At the top of the first bounce. The total number of energy \"units\" is the same in all the diagrams, as required by the principle of conservation of energy. From the diagrams you can tell that the coefficient of restitution $e=\sqrt{7 / 9}$.
@@ -420,7 +420,7 @@ U=\frac{1}{2}-\frac{1}{2} m_{1} v_{1}^{2}(t)-\frac{1}{2} m_{2} v_{2}^{2}(t)=\fra
 
 and now do a parametric plot of $U$ versus $x_{2}-x_{1}$, using $t$ as a parameter. You will end up with a figure like the one below:
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-126.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-126.avif
 :label: fig-5.5
 :alt: The potential energy function reconstructed from the information available for the collision shown in Figs. 3.1, 3.4, 4.5. No information can be gathered from those figures (nor from the explicit expressions and above) on the values of U for x2-x1<0.28 ~mm, the distance of closest approach of the two carts.
 The potential energy function reconstructed from the information available for the collision shown in Figs. 3.1, 3.4, 4.5. No information can be gathered from those figures (nor from the explicit expressions {eq}`eq-5.20` and {eq}`eq-5.21` above) on the values of $U$ for $x_{2}-x_{1}<0.28 \mathrm{~mm}$, the distance of closest approach of the two carts.
@@ -446,7 +446,7 @@ A particle is in a region where the potential energy has the form $U=5 / x$ (in 
 
 A \"ballistic pendulum\" is a device (now largely obsolete, but very useful in its day) to measure the speed of a bullet as it hits a target. Let the target be a block of wood suspended from a string, as in the figure below. When the bullet hits, it is embedded in the wood, and together they swing, like a pendulum, to some maximum height $h$. The question is, how do you find the initial speed of the bullet $\left(v_{i}\right)$ if you know the mass of the bullet $\left(m_{1}\right)$, the mass of the block $\left(m_{2}\right)$, and the height $h ?$
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-127.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-127.avif
 :label: fig-5.6
 :alt: Ballistic pendulum. (a) Before the bullet hits. (b) After the bullet hits and is embedded in the block, at the maximum height of the swing.
 Ballistic pendulum. (a) Before the bullet hits. (b) After the bullet hits and is embedded in the block, at the maximum height of the swing.
@@ -466,7 +466,7 @@ energy.\
 (e) If the coefficient of restitution does not change, how high would the ball rise on a second bounce?\
 (f) On the graphs below, draw the energy bar diagrams for the system: (1) as the ball leaves your hand; (2) just before it hits the ground (assume $h=0$ for practical purposes); (3) just after it leaves the ground on its way up ( $h=0$ still), and (4) at the top of its (first) bounce. Make sure to do this to scale, consistent with the values for the energies you have calculated above.
 
-![Energy bar diagrams for the bouncing ball problem](../images/2024_09_14_9969b06773f10b6936e8g-128.jpg)
+![Energy bar diagrams for the bouncing ball problem](../images/2024_09_14_9969b06773f10b6936e8g-128.avif)
 ```
 
 ```{exercise}

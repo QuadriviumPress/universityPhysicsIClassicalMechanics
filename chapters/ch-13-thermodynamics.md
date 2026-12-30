@@ -64,7 +64,7 @@ which tells you that an object can have a large heat capacity in two ways: one i
 
 Put differently, and somewhat fancifully, substances with a large specific heat are very good at hiding their thermal energy from thermometers (see {numref}`Fig. %s <fig-13.1>` for an example). This, as I said, is an interesting observation, but it also means that measuring heat capacities - or, for that matter, measuring temperature itself-may not be an easy matter. How do we get at the object's internal energy if not through its temperature? Where does one start?
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-324.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-324.avif
 :label: fig-13.1
 :alt: In this simple model of a gas of diatomic molecules, each molecule can store "vibrational" potential energy (both potential and kinetic, through the oscillations of the "spring" that models the interaction between the atoms), plus as at least two kinds of rotational kinetic energy (corresponding to rotations around the axes shown), in addition to just the translational kinetic energy of its center of mass. The latter is the only one directly measured by a gas thermometer, so a diatomic gas has many more ways of "hiding" its thermal energy (and hence, a larger specific heat) than a monoatomic gas.
 In this simple model of a gas of diatomic molecules, each molecule can store \"vibrational\" potential energy (both potential and kinetic, through the oscillations of the \"spring\" that models the interaction between the atoms), plus as at least two kinds of rotational kinetic energy (corresponding to rotations around the axes shown), in addition to just the translational kinetic energy of its center of mass. The latter is the only one directly measured by a gas thermometer, so a diatomic gas has many more ways of \"hiding\" its thermal energy (and hence, a larger specific heat) than a monoatomic gas.
@@ -109,7 +109,7 @@ By using an ideal (or nearly ideal) gas as a thermometer, based on {numref}`Eq. 
 
 {numref}`Eq. %s <eq-13.6>` to work, the temperature must be measured in degrees Kelvin). The zero point of that scale (what we call absolute zero) is the theoretical point at which an ideal gas would shrink to precisely zero volume. Of course, no gas stays ideal (or even gaseous!) at such low temperatures, but the point can easily be found by extrapolation: for instance, imagine plotting experimental values of $V$ vs $T$, at constant pressure, for a nearly ideal gas, using any kind of thermometer scale to measure $T$, over a wide range of temperatures. Then, connect the points by a straight line, and extend the line to where it crosses the $T$ axis (so $V=0$ ); that point gives you the value of absolute zero in the scale you were using, such as -273.15 Celsius, for instance, or -459.67 Fahrenheit.
 
-:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-326.jpg
+:::{figure} ../images/2024_09_14_9969b06773f10b6936e8g-326.avif
 :label: fig-13.2
 :alt: Illustrating how a gas thermometer can be used to define the Kelvin, or absolute, temperature scale.
 Illustrating how a gas thermometer can be used to define the Kelvin, or absolute, temperature scale.

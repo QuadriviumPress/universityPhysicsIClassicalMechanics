@@ -27,3 +27,4 @@ tmp/
 *.log
 *.out
 *.pdf
+exports/
