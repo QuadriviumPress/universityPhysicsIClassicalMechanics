@@ -24,6 +24,9 @@ project:
   license: CC-BY-SA-4.0
   open_access: true
   github: QuadriviumPress/universityPhysicsIClassicalMechanics
+  abbreviations:
+    SI: International System of Units
+    AU: astronomical unit
   toc:
     - file: index.md
     - file: preface.md
@@ -45,6 +48,7 @@ project:
 site:
   title: "University Physics I: Classical Mechanics"
   options:
+    outline_maxdepth: 2
     style: css/custom.css
     favicon: images/favicon.svg
     logo: images/logo.svg
