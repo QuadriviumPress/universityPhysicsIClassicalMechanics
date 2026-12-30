@@ -24,6 +24,13 @@ before attempting the numbered problems.
 This edition preserves the content of the source textbook. Its canonical
 source is the MyST Markdown in this repository.
 
+## Downloadable editions
+
+<!-- export-downloads:start -->
+The published site lists the available PDF and Word editions here, with their
+export dates and source revisions. The website may contain more recent changes.
+<!-- export-downloads:end -->
+
 ## Source and license
 
 The [original open textbook](https://scholarworks.uark.edu/oer/3/) was
