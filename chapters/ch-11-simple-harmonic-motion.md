@@ -1,6 +1,6 @@
 ---
 title: "11. Simple harmonic motion"
-short_title: "Chapter 11"
+short_title: "Chapter 11. Simple harmonic motion"
 label: ch-11
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "4. Kinetic Energy"
-short_title: "Chapter 4"
+short_title: "Chapter 4. Kinetic Energy"
 label: ch-4
 ---
 

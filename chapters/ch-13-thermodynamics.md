@@ -1,6 +1,6 @@
 ---
 title: "13. Thermodynamics"
-short_title: "Chapter 13"
+short_title: "Chapter 13. Thermodynamics"
 label: ch-13
 ---
 

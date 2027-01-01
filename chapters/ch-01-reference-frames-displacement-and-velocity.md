@@ -1,6 +1,6 @@
 ---
 title: "1. Reference frames, displacement, and velocity"
-short_title: "Chapter 1"
+short_title: "Chapter 1. Reference frames, displacement, and velocity"
 label: ch-1
 ---
 

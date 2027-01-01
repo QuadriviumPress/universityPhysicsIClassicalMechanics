@@ -1,6 +1,6 @@
 ---
 title: "3. Momentum and Inertia"
-short_title: "Chapter 3"
+short_title: "Chapter 3. Momentum and Inertia"
 label: ch-3
 ---
 

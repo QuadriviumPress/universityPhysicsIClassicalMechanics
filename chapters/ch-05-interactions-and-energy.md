@@ -1,6 +1,6 @@
 ---
 title: "5. Interactions and energy"
-short_title: "Chapter 5"
+short_title: "Chapter 5. Interactions and energy"
 label: ch-5
 ---
 

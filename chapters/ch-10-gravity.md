@@ -1,6 +1,6 @@
 ---
 title: "10. Gravity"
-short_title: "Chapter 10"
+short_title: "Chapter 10. Gravity"
 label: ch-10
 ---
 

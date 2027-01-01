@@ -1,6 +1,6 @@
 ---
 title: "6. Interactions, part 2: Forces"
-short_title: "Chapter 6"
+short_title: "Chapter 6. Interactions, part 2: Forces"
 label: ch-6
 ---
 

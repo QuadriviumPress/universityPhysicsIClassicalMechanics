@@ -1,6 +1,6 @@
 ---
 title: "8. Motion in two dimensions"
-short_title: "Chapter 8"
+short_title: "Chapter 8. Motion in two dimensions"
 label: ch-8
 ---
 

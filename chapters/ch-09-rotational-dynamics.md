@@ -1,6 +1,6 @@
 ---
 title: "9. Rotational dynamics"
-short_title: "Chapter 9"
+short_title: "Chapter 9. Rotational dynamics"
 label: ch-9
 ---
 

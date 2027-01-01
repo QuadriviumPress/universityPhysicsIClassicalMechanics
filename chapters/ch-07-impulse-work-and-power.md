@@ -1,6 +1,6 @@
 ---
 title: "7. Impulse, Work and Power"
-short_title: "Chapter 7"
+short_title: "Chapter 7. Impulse, Work and Power"
 label: ch-7
 ---
 

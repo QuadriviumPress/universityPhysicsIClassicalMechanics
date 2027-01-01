@@ -1,6 +1,6 @@
 ---
 title: "2. Acceleration"
-short_title: "Chapter 2"
+short_title: "Chapter 2. Acceleration"
 label: ch-2
 ---
 
