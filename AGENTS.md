@@ -33,6 +33,9 @@ npm run build:docx
 
 ## Presentation gap
 
+Each chapter opens with learning objectives. The new self-check uses
+`N.0` and a linked dropdown solution. Keep it separate from the source problems.
+
 End-of-chapter problems use `{exercise}` with `ch-N-problem-M` labels and an `:enumerator:` of `N.M`. Keep those labels, since they are published link targets. Prose links keep the source's wording, such as "Problem 1 from Chapter 3". `### Other questions` in chapter 13 is a heading outside the exercises.
 
 The source supplies no answers to these problems, so do not add empty `{solution}` dropdowns. The `### Solution` headings belong to the worked examples. Keep those examples as visible, numbered sections, because the text cites their numbers.

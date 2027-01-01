@@ -4,7 +4,18 @@ short_title: "Chapter 9"
 label: ch-9
 ---
 
-[In summary](#sec-9.7) · [Examples](#sec-9.8) · [Problems](#sec-9.9)
+[In summary](#sec-9.7) · [Examples](#sec-9.8) · [Self-check](#ex:review:09) · [Problems](#sec-9.9)
+
+```{tip} As you read
+:class: qp-chapter
+
+Compare a hoop and a solid disk of equal mass and radius. Predict which accelerates faster down a slope without slipping.
+```
+
+```{note} Learning objectives
+- Calculate torque about a chosen axis.
+- Relate rotational and translational motion for a rolling body.
+```
 
 Rotational motion, which involves an object spinning around an axis, or revolving around a point in space, is actually rather common in nature, so much so that Galileo thought (mistakenly) that circular motion, rather than motion on a straight line, was the \"natural,\" or \"unforced\" state of motion for any body. Galileo was wrong, but there is at least one sense in which it is true that rotational motion, once started, can go on forever in the absence of external forces. The underlying principle is the conservation of angular momentum, which I will introduce later in this chapter.
 
@@ -706,6 +717,22 @@ a=\frac{m_{2} g}{m_{1}+m_{2}+I / R^{2}}
 :::
 
 If you look at the structure of this equation, it all makes sense. The numerator is the force of gravity on block 2, which is, ultimately, the force responsible for setting the whole thing in motion. The denominator is, essentially, the inertia of the system: ordinary inertia for the blocks, and rotational inertia for the pulley. Note further that, if we treat the pulley as a flat, homogeneous disk of mass $M$, then $I=\frac{1}{2} M R^{2}$, and the denominator of {eq}`eq-9.55` becomes just $m_{1}+m_{2}+M / 2$.
+
+## Before the problems
+
+```{exercise} Self-check
+:label: ex:review:09
+:enumerator: 9.0
+
+You push perpendicular to a door at half the distance from the hinges that you used before. How must the force change to give the same torque?
+```
+
+```{solution} ex:review:09
+:label: sol:review:09
+:class: dropdown
+
+Double the force. For a perpendicular push the torque magnitude is the distance from the axis times the force, so halving one factor requires doubling the other.
+```
 
 (sec-9.9)=
 ## 9.9 Problems

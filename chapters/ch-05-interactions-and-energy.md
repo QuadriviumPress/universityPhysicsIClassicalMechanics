@@ -4,7 +4,18 @@ short_title: "Chapter 5"
 label: ch-5
 ---
 
-[In summary](#sec-5.5) · [Examples](#sec-5.6) · [Problems](#sec-5.8)
+[In summary](#sec-5.5) · [Examples](#sec-5.6) · [Self-check](#ex:review:05) · [Problems](#sec-5.8)
+
+```{tip} As you read
+:class: qp-chapter
+
+Draw an energy account for a sliding object and its surroundings. Where does the lost kinetic energy appear?
+```
+
+```{note} Learning objectives
+- Identify the energy stores involved in an interaction.
+- Account for dissipation by choosing a system that includes the heated objects.
+```
 
 (sec-5.1)=
 ## 5.1 Conservative interactions
@@ -425,6 +436,22 @@ and now do a parametric plot of $U$ versus $x_{2}-x_{1}$, using $t$ as a paramet
 :alt: The potential energy function reconstructed from the information available for the collision shown in Figs. 3.1, 3.4, 4.5. No information can be gathered from those figures (nor from the explicit expressions and above) on the values of U for x2-x1<0.28 ~mm, the distance of closest approach of the two carts.
 The potential energy function reconstructed from the information available for the collision shown in Figs. 3.1, 3.4, 4.5. No information can be gathered from those figures (nor from the explicit expressions {eq}`eq-5.20` and {eq}`eq-5.21` above) on the values of $U$ for $x_{2}-x_{1}<0.28 \mathrm{~mm}$, the distance of closest approach of the two carts.
 :::
+
+## Before the problems
+
+```{exercise} Self-check
+:label: ex:review:05
+:enumerator: 5.0
+
+A sliding block stops on a rough horizontal floor. For a system containing the block and floor, what replaces the lost kinetic energy?
+```
+
+```{solution} ex:review:05
+:label: sol:review:05
+:class: dropdown
+
+Friction raises the internal energy of the surfaces. If we neglect sound and energy transfer to the surroundings, that increase equals the initial kinetic energy.
+```
 
 (sec-5.8)=
 ## 5.8 Problems

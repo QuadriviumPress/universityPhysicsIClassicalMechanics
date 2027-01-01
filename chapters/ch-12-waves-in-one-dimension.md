@@ -4,7 +4,18 @@ short_title: "Chapter 12"
 label: ch-12
 ---
 
-[In summary](#sec-12.4) · [Examples](#sec-12.5) · [Problems](#sec-12.7)
+[In summary](#sec-12.4) · [Examples](#sec-12.5) · [Self-check](#ex:review:12) · [Problems](#sec-12.7)
+
+```{tip} As you read
+:class: qp-chapter
+
+Sketch the first three standing modes of a fixed string. Count the interior nodes in each.
+```
+
+```{note} Learning objectives
+- Relate wave speed, wavelength and frequency.
+- Use fixed endpoints to predict the allowed wavelengths of a standing wave.
+```
 
 (sec-12.1)=
 ## 12.1 Traveling waves
@@ -483,6 +494,22 @@ c \simeq d \sqrt{\frac{k}{m}}
 :::
 
 This is of the general form $\sqrt{\text { stiffness/inertia }}$ (as per {numref}`Eq. %s <eq-12.10>`). Basically, in the long-wavelength limit, the medium appears homogeneous to the wave - it cannot \"tell\" that it is a chain of discrete particles. When you consider that everything that looks homogeneous on a macroscopic scale is actually made of discrete atoms or molecules at the microscopic level, you can see that this model is perhaps not as artificial as it might seem, and that in general you should, in fact, expect some kind of dispersion to occur in any medium, at sufficiently small wavelengths.
+
+## Before the problems
+
+```{exercise} Self-check
+:label: ex:review:12
+:enumerator: 12.0
+
+A string fixed at both ends vibrates with three loops separated by nodes. How does its wavelength compare with the string length $L$?
+```
+
+```{solution} ex:review:12
+:label: sol:review:12
+:class: dropdown
+
+Each loop spans half a wavelength. Three loops fill the string, so $L=3\lambda/2$ and the wavelength is $2L/3$.
+```
 
 (sec-12.7)=
 ## 12.7 Problems

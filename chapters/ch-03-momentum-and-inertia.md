@@ -4,7 +4,18 @@ short_title: "Chapter 3"
 label: ch-3
 ---
 
-[In summary](#sec-3.4) · [Examples](#sec-3.5) · [Problems](#sec-3.6)
+[In summary](#sec-3.4) · [Examples](#sec-3.5) · [Self-check](#ex:review:03) · [Problems](#sec-3.6)
+
+```{tip} As you read
+:class: qp-chapter
+
+Choose a collision and draw momentum arrows before and after it. Check the vector sum for the whole system.
+```
+
+```{note} Learning objectives
+- Use momentum conservation to predict recoil.
+- Relate total momentum to the motion of the center of mass.
+```
 
 (sec-3.1)=
 ## 3.1 Inertia
@@ -418,6 +429,22 @@ v_{1 f} & =v_{2 f}-1
 :::
 
 Now substitute the second equation, which I have \"solved\" already for $v_{1 f}$, in the first equation and solve for $v_{2 f}$. The result is $v_{2 f}=0.824 \mathrm{~m} / \mathrm{s}$, which, when substituted back in the relative velocity equation, gives $v_{1 f}=-0.176 \mathrm{~m} / \mathrm{s}$.
+
+## Before the problems
+
+```{exercise} Self-check
+:label: ex:review:03
+:enumerator: 3.0
+
+A stationary boat carries a passenger who walks toward the bow. With negligible horizontal force from the water, what moves toward the stern relative to the shore?
+```
+
+```{solution} ex:review:03
+:label: sol:review:03
+:class: dropdown
+
+The boat moves backward. The passenger gains forward momentum, so the boat gains equal backward momentum. The center of mass of the pair stays fixed horizontally.
+```
 
 (sec-3.6)=
 ## 3.6 Problems

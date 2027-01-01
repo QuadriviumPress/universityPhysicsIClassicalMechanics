@@ -4,7 +4,18 @@ short_title: "Chapter 13"
 label: ch-13
 ---
 
-[In summary](#sec-13.5) · [Examples](#sec-13.6) · [Problems](#sec-13.7)
+[In summary](#sec-13.5) · [Examples](#sec-13.6) · [Self-check](#ex:review:13) · [Problems](#sec-13.7)
+
+```{tip} As you read
+:class: qp-chapter
+
+Choose a gas as your system. Mark the directions of heat and work transfers during a compression before assigning signs.
+```
+
+```{note} Learning objectives
+- Track heat and work across a system boundary.
+- Use entropy to distinguish spontaneous heat flow from its reverse.
+```
 
 (sec-13.1)=
 ## 13.1 Introduction
@@ -421,6 +432,22 @@ v_{r m s}=\sqrt{2.33 \times 10^{5} \frac{\mathrm{m}^{2}}{\mathrm{~s}^{2}}}=483 \
 :::
 
 This is of the same order of magnitude as (but larger than) the speed of sound in air at room temperature (about $340 \mathrm{~m} / \mathrm{s}$, as you may recall from {ref}`Chapter 12 <ch-12>`).
+
+## Before the problems
+
+```{exercise} Self-check
+:label: ex:review:13
+:enumerator: 13.0
+
+A gas returns to its initial state after doing 40 J of net work on its surroundings. Did it absorb or release heat overall?
+```
+
+```{solution} ex:review:13
+:label: sol:review:13
+:class: dropdown
+
+Its internal energy returns to its original value. The first law therefore requires a net input of 40 J as heat to balance the work done by the gas.
+```
 
 (sec-13.7)=
 ## 13.7 Problems

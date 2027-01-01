@@ -4,7 +4,18 @@ short_title: "Chapter 4"
 label: ch-4
 ---
 
-[In summary](#sec-4.3) · [Examples](#sec-4.4) · [Problems](#sec-4.5)
+[In summary](#sec-4.3) · [Examples](#sec-4.4) · [Self-check](#ex:review:04) · [Problems](#sec-4.5)
+
+```{tip} As you read
+:class: qp-chapter
+
+Compare two bodies with equal momentum and different masses. Which has more kinetic energy?
+```
+
+```{note} Learning objectives
+- Compare kinetic energy and momentum in different frames.
+- Separate the kinetic energy of center-of-mass motion from the energy available in a collision.
+```
 
 (sec-4.1)=
 ## 4.1 Kinetic Energy
@@ -441,6 +452,22 @@ K_{\text {sys }, f}^{\prime}=133 \mathrm{~J}, \quad K_{c m}^{\prime}=112 \mathrm
 \end{aligned}$$
 
 So, even though the total kinetic energy is different in the two reference frames, all the (inertial) observers will agree as to the amount of kinetic energy \"lost\" in the collision, as well as the amount of kinetic energy put back into the system by the players' pushing on each other.
+
+## Before the problems
+
+```{exercise} Self-check
+:label: ex:review:04
+:enumerator: 4.0
+
+Two equal masses move toward each other at equal speeds. In their center-of-mass frame, can their kinetic energies cancel as their momenta do?
+```
+
+```{solution} ex:review:04
+:label: sol:review:04
+:class: dropdown
+
+Each kinetic energy is positive because speed is squared. The total momentum is zero, but all the kinetic energy is available for conversion in a collision.
+```
 
 (sec-4.5)=
 ## 4.5 Problems

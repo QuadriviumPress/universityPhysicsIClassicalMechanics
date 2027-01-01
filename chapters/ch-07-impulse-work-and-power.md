@@ -4,7 +4,18 @@ short_title: "Chapter 7"
 label: ch-7
 ---
 
-[In summary](#sec-7.6) · [Examples](#sec-7.7) · [Problems](#sec-7.8)
+[In summary](#sec-7.6) · [Examples](#sec-7.7) · [Self-check](#ex:review:07) · [Problems](#sec-7.8)
+
+```{tip} As you read
+:class: qp-chapter
+
+Compare a force acting for a long time with a force acting over a long distance. Which information determines impulse and which determines work?
+```
+
+```{note} Learning objectives
+- Distinguish impulse from work using the relevant change in motion.
+- Calculate average power from energy transferred over time.
+```
 
 (sec-7.1)=
 ## 7.1 Introduction: work and impulse
@@ -578,6 +589,22 @@ As my legs continue to stretch, and move upwards, the force they exert on the gr
 (d) The only force that does work on my body during the process described in (c) is gravity, since, again, the point of application of $F^{n}$ is the point of contact between my feet and the ground, and that point does not move up or down - it is always level with the ground. So $W_{\text {ext,sys }}=W_{\text {grav }}$, which in this case is actually negative: $W_{\text {grav }}=-m g\left(h_{3}-h_{2}\right)$.
 
 In going from (B) to (C), there is no change in your kinetic energy, since you start at rest and end (momentarily) with zero velocity at the top of the jump. So the fact that there is a net negative work done on you means that the energy inside your body must have gone down. Clearly, some of this is just a decrease in elastic potential energy. However, since $h_{3}$ (the final height of your center of mass) is greater than $h_{1}$ (its initial height at (A), before crouching), there is a net loss of energy in your body as a result of the whole process. The most obvious place to look for this loss is in chemical energy: you \"burned\" some calories in the process, primarily when pushing hard against the ground.
+
+## Before the problems
+
+```{exercise} Self-check
+:label: ex:review:07
+:enumerator: 7.0
+
+A ball bounces straight back from a wall with its original speed. Can the net impulse be nonzero if the net work is zero?
+```
+
+```{solution} ex:review:07
+:label: sol:review:07
+:class: dropdown
+
+Yes. The momentum reverses direction, so the impulse has twice the magnitude of the initial momentum. The speed and hence kinetic energy are unchanged, so the net work is zero.
+```
 
 (sec-7.8)=
 ## 7.8 Problems

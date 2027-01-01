@@ -4,7 +4,18 @@ short_title: "Chapter 11"
 label: ch-11
 ---
 
-[In summary](#sec-11.4) · [Examples](#sec-11.5) · [Problems](#sec-11.7)
+[In summary](#sec-11.4) · [Examples](#sec-11.5) · [Self-check](#ex:review:11) · [Problems](#sec-11.7)
+
+```{tip} As you read
+:class: qp-chapter
+
+Compare the graphs of displacement and acceleration over one period. Where do their signs differ?
+```
+
+```{note} Learning objectives
+- Identify the restoring force required for simple harmonic motion.
+- Predict the effect of length on a pendulum’s small-angle period.
+```
 
 (sec-11.1)=
 ## 11.1 Introduction: the physics of oscillations
@@ -582,6 +593,22 @@ the oscillations will not change, but the equilibrium position will. In {numref}
 :::
 
 So, if you measure the angular displacement of the equilibrium position, you can get $F^{G}$. This displacement is going to be very small, but you can try to monitor the position of the dumbbell by, for instance, reflecting a laser from it (or, one or both of your small masses could be a small laser). Tracking the oscillations of the point of laser light on the wall, you might be able to detect the very small shift predicted by {numref}`Eq. %s <eq-11.38>`.
+
+## Before the problems
+
+```{exercise} Self-check
+:label: ex:review:11
+:enumerator: 11.0
+
+A pendulum clock runs slow. Should you shorten or lengthen its pendulum to make it tick faster?
+```
+
+```{solution} ex:review:11
+:label: sol:review:11
+:class: dropdown
+
+Shorten it. For small swings the period is proportional to the square root of length, so a shorter pendulum completes each swing cycle sooner.
+```
 
 (sec-11.7)=
 ## 11.7 Problems

@@ -18,11 +18,43 @@ introduction to thermodynamics.
 
 Read the [Preface](preface.md) or begin with
 [Reference frames, displacement, and velocity](chapters/ch-01-reference-frames-displacement-and-velocity.md).
+Read the learning objectives first.
 Use *In summary* to review the main results. Work through the examples
 before attempting the numbered problems.
 
+Try the **Self-check** before the problem set. Explain your prediction, then
+open the solution to compare your reasoning.
+
 This edition preserves the content of the source textbook. Its canonical
 source is the MyST Markdown in this repository.
+
+## Quick review
+
+Try each question before opening it. Follow the link inside to review the topic.
+
+```{admonition} You complete one lap of a 400 m track. What is your displacement?
+:class: dropdown qp-review
+
+Zero. The finish and start coincide. The distance traveled is 400 m, but displacement depends only on the endpoints.
+
+[Review displacement](chapters/ch-01-reference-frames-displacement-and-velocity.md)
+```
+
+```{admonition} A cart doubles its mass and halves its velocity. How does its momentum change?
+:class: dropdown qp-review
+
+Momentum stays the same. The two factors cancel in the product of mass and velocity.
+
+[Review momentum](chapters/ch-03-momentum-and-inertia.md)
+```
+
+```{admonition} Where can you touch an ideal vibrating string without disturbing a particular standing mode?
+:class: dropdown qp-review
+
+At a node of that mode. Its displacement stays zero there throughout the cycle.
+
+[Review standing waves](chapters/ch-12-waves-in-one-dimension.md)
+```
 
 ## Downloadable editions
 

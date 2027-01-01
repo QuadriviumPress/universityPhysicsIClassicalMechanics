@@ -4,7 +4,18 @@ short_title: "Chapter 1"
 label: ch-1
 ---
 
-[In summary](#sec-1.4) · [Examples](#sec-1.5) · [Problems](#sec-1.6)
+[In summary](#sec-1.4) · [Examples](#sec-1.5) · [Self-check](#ex:review:01) · [Problems](#sec-1.6)
+
+```{tip} As you read
+:class: qp-chapter
+
+Describe a dropped object from the viewpoints of a passenger and a stationary observer. Which velocity components differ?
+```
+
+```{note} Learning objectives
+- Distinguish position, displacement and distance traveled.
+- Convert a velocity measured on a moving platform to the ground frame.
+```
 
 (sec-1.1)=
 ## 1.1 Introduction
@@ -570,6 +581,22 @@ v_{A B}=v_{F B}-v_{F A}=5 \frac{\mathrm{m}}{\mathrm{s}}-\left(-4 \frac{\mathrm{m
 :::
 
 Part (e): You may find this a bit surprising, but if you think about it the explanation for why Ann lost the race, despite her running at the same speed as Becky relative to the surface she was standing on, has to be that she actually ran a longer distance on that surface! Since she was running for a total of 12.5 s at a constant speed (not velocity!) of $5 \mathrm{~m} / \mathrm{s}$ in the walkway frame, then in that frame she ran a distance $d=|v| \Delta t=5 \times 12.5=62.5 \mathrm{~m}$. That is the total length of walkway that she actually stepped on.
+
+## Before the problems
+
+```{exercise} Self-check
+:label: ex:review:01
+:enumerator: 1.0
+
+You walk toward the rear of a train at 2 m/s relative to the train. It travels forward at 12 m/s. In what direction do you move relative to the ground?
+```
+
+```{solution} ex:review:01
+:label: sol:review:01
+:class: dropdown
+
+Take forward as positive. Your ground velocity is $12-2=10$ m/s forward, even though your position in the train shifts toward the rear.
+```
 
 (sec-1.6)=
 ## 1.6 Problems

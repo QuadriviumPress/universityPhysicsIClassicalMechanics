@@ -4,7 +4,18 @@ short_title: "Chapter 8"
 label: ch-8
 ---
 
-[In summary](#sec-8.5) · [Examples](#sec-8.6) · [Problems](#sec-8.8)
+[In summary](#sec-8.5) · [Examples](#sec-8.6) · [Self-check](#ex:review:08) · [Problems](#sec-8.8)
+
+```{tip} As you read
+:class: qp-chapter
+
+Draw axes parallel and perpendicular to an incline. Identify the component of gravity that changes the speed along the surface.
+```
+
+```{note} Learning objectives
+- Resolve forces along axes suited to an incline or circular path.
+- Predict projectile motion from independent horizontal and vertical components.
+```
 
 (sec-8.1)=
 ## 8.1 Dealing with forces in two dimensions
@@ -753,6 +764,22 @@ The cyan angle in the picture, which we could call $\Delta \theta_{\text {part }
 This tells us the two angles are going to be pretty close if they are small enough, which is what happens if the puck starts close enough to the wall in the first place. The picture shows, for clarity, the case when $r=0.7 R$, which gives $\Delta \theta_{\text {room }}=1.02 \mathrm{rad}$, and $\Delta \theta_{\text {part }}=\tan ^{-1}(1.02)=0.8 \mathrm{rad}$. For $r=0.9 R$, on the other hand, one finds $\Delta \theta_{\text {room }}=0.48 \mathrm{rad}$, and $\Delta \theta_{\text {part }}=\tan ^{-1}(0.48)=0.45 \mathrm{rad}$.
 
 In terms of pseudoforces (forces that do not, physically, exist, but may be introduced to describe mathematically the motion of objects in non-inertial frames of reference), the non-inertial observer would say that the puck heads towards the wall because of a centrifugal force (that is, a force pointing away from the center of rotation), and while doing so it drifts to the right because of the so-called Coriolis force.
+
+## Before the problems
+
+```{exercise} Self-check
+:label: ex:review:08
+:enumerator: 8.0
+
+One ball rolls horizontally off a table as another is dropped from rest at the same height. Which reaches the floor first in still air if drag is negligible?
+```
+
+```{solution} ex:review:08
+:label: sol:review:08
+:class: dropdown
+
+They arrive together. Both start with zero vertical velocity and fall through the same height with the same vertical acceleration.
+```
 
 (sec-8.8)=
 ## 8.8 Problems

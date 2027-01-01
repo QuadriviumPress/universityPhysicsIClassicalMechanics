@@ -4,7 +4,18 @@ short_title: "Chapter 2"
 label: ch-2
 ---
 
-[In summary](#sec-2.4) · [Examples](#sec-2.5) · [Problems](#sec-2.6)
+[In summary](#sec-2.4) · [Examples](#sec-2.5) · [Self-check](#ex:review:02) · [Problems](#sec-2.6)
+
+```{tip} As you read
+:class: qp-chapter
+
+Find a case where acceleration is positive but speed decreases. Sketch the corresponding velocity graph.
+```
+
+```{note} Learning objectives
+- Infer acceleration from the slope of a velocity graph.
+- Use signed velocities to describe free fall.
+```
 
 (sec-2.1)=
 ## 2.1 The law of inertia
@@ -353,6 +364,22 @@ so the final height is $25.9-7.21=18.7 \mathrm{~m}$.\
 (d) This is just motion with constant speed to cover 18.7 m at $5 \mathrm{~m} / \mathrm{s}$. The time it takes is 3.74 s .
 
 The graphs for this motion are shown earlier in the chapter, in {numref}`Figure %s <fig-2.3>`.
+
+## Before the problems
+
+```{exercise} Self-check
+:label: ex:review:02
+:enumerator: 2.0
+
+With upward positive, a falling ball’s velocity changes from −3 m/s to −8 m/s in half a second. Is it slowing down?
+```
+
+```{solution} ex:review:02
+:label: sol:review:02
+:class: dropdown
+
+Its speed increases from 3 to 8 m/s. The acceleration is $(-8+3)/0.5=-10$ m/s², in the same direction as the velocity.
+```
 
 (sec-2.6)=
 ## 2.6 Problems

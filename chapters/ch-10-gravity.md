@@ -4,7 +4,18 @@ short_title: "Chapter 10"
 label: ch-10
 ---
 
-[In summary](#sec-10.3) · [Examples](#sec-10.4) · [Problems](#sec-10.6)
+[In summary](#sec-10.3) · [Examples](#sec-10.4) · [Self-check](#ex:review:10) · [Problems](#sec-10.6)
+
+```{tip} As you read
+:class: qp-chapter
+
+Sketch gravitational acceleration against distance outside a planet. Mark the value at twice the surface radius.
+```
+
+```{note} Learning objectives
+- Apply the inverse-square law using distance from the center of a planet.
+- Explain why an orbiting astronaut feels weightless.
+```
 
 (sec-10.1)=
 ## 10.1 The inverse-square law
@@ -527,6 +538,22 @@ An elongated moon revolving around a planet in a clockwise orbit, and at the sam
 (b)
 
 Note that, by the same argument, we would expect the tidal forces on the Earth due to the moon to try and bring the Earth into tidal locking with the moon - that is, to try to bring the duration of an Earth day closer to that of a lunar month. Indeed, the moon's tidal forces have been slowing down the Earth's rotation for billions of years now, and continue to do so by about 15 microseconds every year. This process requires dissipation of energy, (which is in fact associated with the ocean tides: think of the frictional forces caused by the waves, as the tide comes in and out); however, to the extent that the Earth-moon system may be treated as isolated, its total angular momentum cannot change, and so the slowing-down of the Earth is accompanied by a very gradual increase in the radius of the moon's orbit-about 3.8 cm per year, currently-to keep the total angular momentum constant.
+
+## Before the problems
+
+```{exercise} Self-check
+:label: ex:review:10
+:enumerator: 10.0
+
+A spacecraft moves from the surface of a spherical planet to an altitude equal to the planet’s radius. What fraction of the original gravitational acceleration remains?
+```
+
+```{solution} ex:review:10
+:label: sol:review:10
+:class: dropdown
+
+The distance from the center doubles. The inverse-square law gives one quarter of the surface acceleration. An astronaut in free fall there would still feel weightless.
+```
 
 (sec-10.6)=
 ## 10.6 Problems

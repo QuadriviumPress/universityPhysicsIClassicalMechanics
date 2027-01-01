@@ -4,7 +4,18 @@ short_title: "Chapter 6"
 label: ch-6
 ---
 
-[In summary](#sec-6.5) · [Examples](#sec-6.6) · [Problems](#sec-6.7)
+[In summary](#sec-6.5) · [Examples](#sec-6.6) · [Self-check](#ex:review:06) · [Problems](#sec-6.7)
+
+```{tip} As you read
+:class: qp-chapter
+
+Sketch a potential energy curve with a minimum. Use its slope to predict the force on either side.
+```
+
+```{note} Learning objectives
+- Construct a free-body diagram for one member of an interacting pair.
+- Infer the direction of a conservative force from a potential energy graph.
+```
 
 (sec-6.1)=
 ## 6.1 Force
@@ -544,6 +555,22 @@ $$\Delta x=\frac{v_{i}^{2}}{2 \mu_{s} g}=\frac{(13.4 \mathrm{~m} / \mathrm{s})^{
 $$\Delta x=\frac{v_{i}^{2}}{2 \mu_{k} g}=\frac{(13.4 \mathrm{~m} / \mathrm{s})^{2}}{2 \times 0.2 \times 9.81 \mathrm{~m} / \mathrm{s}^{2}}=45.8 \mathrm{~m}$$
 
 This is a huge distance, close to half a football field! If these numbers are accurate, you can see that locking your brakes in the rain can have some pretty bad consequences.
+
+## Before the problems
+
+```{exercise} Self-check
+:label: ex:review:06
+:enumerator: 6.0
+
+Potential energy decreases as you move to the right. Which way does the corresponding force point?
+```
+
+```{solution} ex:review:06
+:label: sol:review:06
+:class: dropdown
+
+The slope is negative. Since $F_x=-dU/dx$, the force points to the right, regardless of the chosen zero of potential energy.
+```
 
 (sec-6.7)=
 ## 6.7 Problems
