@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-11-simple-harmonic-motion.pdf
+    title: Download chapter PDF
+    static: true
 title: "11. Simple harmonic motion"
 short_title: "Chapter 11. Simple harmonic motion"
 label: ch-11

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-04-kinetic-energy.pdf
+    title: Download chapter PDF
+    static: true
 title: "4. Kinetic Energy"
 short_title: "Chapter 4. Kinetic Energy"
 label: ch-4

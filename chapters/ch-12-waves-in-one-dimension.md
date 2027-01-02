@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-12-waves-in-one-dimension.pdf
+    title: Download chapter PDF
+    static: true
 title: "12. Waves in one dimension"
 short_title: "Chapter 12. Waves in one dimension"
 label: ch-12

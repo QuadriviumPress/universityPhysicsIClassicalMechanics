@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-06-interactions-part-2-forces.pdf
+    title: Download chapter PDF
+    static: true
 title: "6. Interactions, part 2: Forces"
 short_title: "Chapter 6. Interactions, part 2: Forces"
 label: ch-6

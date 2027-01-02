@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-09-rotational-dynamics.pdf
+    title: Download chapter PDF
+    static: true
 title: "9. Rotational dynamics"
 short_title: "Chapter 9. Rotational dynamics"
 label: ch-9

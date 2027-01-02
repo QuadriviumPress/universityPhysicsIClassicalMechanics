@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-03-momentum-and-inertia.pdf
+    title: Download chapter PDF
+    static: true
 title: "3. Momentum and Inertia"
 short_title: "Chapter 3. Momentum and Inertia"
 label: ch-3

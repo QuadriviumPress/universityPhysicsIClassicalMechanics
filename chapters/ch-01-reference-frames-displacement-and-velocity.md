@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-01-reference-frames-displacement-and-velocity.pdf
+    title: Download chapter PDF
+    static: true
 title: "1. Reference frames, displacement, and velocity"
 short_title: "Chapter 1. Reference frames, displacement, and velocity"
 label: ch-1

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-05-interactions-and-energy.pdf
+    title: Download chapter PDF
+    static: true
 title: "5. Interactions and energy"
 short_title: "Chapter 5. Interactions and energy"
 label: ch-5

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-07-impulse-work-and-power.pdf
+    title: Download chapter PDF
+    static: true
 title: "7. Impulse, Work and Power"
 short_title: "Chapter 7. Impulse, Work and Power"
 label: ch-7

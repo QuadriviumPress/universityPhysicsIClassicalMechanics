@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-02-acceleration.pdf
+    title: Download chapter PDF
+    static: true
 title: "2. Acceleration"
 short_title: "Chapter 2. Acceleration"
 label: ch-2

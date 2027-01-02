@@ -81,3 +81,19 @@ references with file and line numbers. It runs as part of verification.
 Corrections and improvements are welcome. Please open an issue or pull request.
 Compare substantive changes against the [original OER](https://scholarworks.uark.edu/oer/3/)
 when in doubt.
+
+## Individual chapter PDFs
+
+With the full PDF in `exports/` (from `npm run build:pdf` or the Exports
+artifact), run the following in a Python virtual environment before building
+the site.
+
+```sh
+python3 -m pip install PyMuPDF==1.26.7 PyYAML==6.0.3
+npm run build:chapters
+npm run build
+```
+
+Each chapter keeps the book's printed page numbers and includes its attribution
+page. Pages deployment runs the extraction automatically when a compatible
+book PDF is available.

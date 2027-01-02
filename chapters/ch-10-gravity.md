@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-10-gravity.pdf
+    title: Download chapter PDF
+    static: true
 title: "10. Gravity"
 short_title: "Chapter 10. Gravity"
 label: ch-10
