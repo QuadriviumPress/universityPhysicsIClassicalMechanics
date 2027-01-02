@@ -4,7 +4,7 @@ short_title: "Chapter 11. Simple harmonic motion"
 label: ch-11
 ---
 
-[In summary](#sec-11.4) · [Examples](#sec-11.5) · [Self-check](#ex:review:11) · [Problems](#sec-11.7)
+[In summary](#sec-11.4) · [Examples](#sec-11.5) · [Self-check](#ex:review:11) · [Problems](#sec-11.7) · [Before you move on](#check-11)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -656,3 +656,10 @@ Consider the block hanging from a spring shown in {numref}`Figure %s <fig-11.6>`
 (b) If you stretch the spring by an additional 2 cm downward from this equilibrium position, and release it, what will be the frequency of the oscillations?\
 (c) Now consider the system formed by the spring, the block, and the earth. Take the \"zero\" of gravitational potential energy to be at the height $y_{0}^{\prime}$ (the equilibrium point; you may also use this as the origin for the vertical coordinate!), and calculate all the energies in the system (kinetic, spring/elastic, and gravitational) at the highest point in the oscillation, the equilibrium point, and the lowest point. Verify that the sum is indeed constant.
 ```
+
+(check-11)=
+## Before you move on
+
+At which points in the motion is the restoring force largest in magnitude?
+
+Next · [12. Waves in one dimension](ch-12-waves-in-one-dimension.md)

@@ -4,7 +4,7 @@ short_title: "Chapter 10. Gravity"
 label: ch-10
 ---
 
-[In summary](#sec-10.3) · [Examples](#sec-10.4) · [Self-check](#ex:review:10) · [Problems](#sec-10.6)
+[In summary](#sec-10.3) · [Examples](#sec-10.4) · [Self-check](#ex:review:10) · [Problems](#sec-10.6) · [Before you move on](#check-10)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -632,3 +632,10 @@ Let us start a little before that. Suppose the stars have the same mass, $M=2.6 
 Jupiter's distance to the sun is 5.2 astronomical units. How long does it take for Jupiter to complete\
 an orbit around the sun, in earth years? (Do not look it up! You need to show how you can calculate it using what you have learned in this chapter.)
 ```
+
+(check-10)=
+## Before you move on
+
+How does gravitational acceleration change when the distance from a planet’s center doubles?
+
+Next · [11. Simple harmonic motion](ch-11-simple-harmonic-motion.md)

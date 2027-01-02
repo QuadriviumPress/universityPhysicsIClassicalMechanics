@@ -4,7 +4,7 @@ short_title: "Chapter 2. Acceleration"
 label: ch-2
 ---
 
-[In summary](#sec-2.4) · [Examples](#sec-2.5) · [Self-check](#ex:review:02) · [Problems](#sec-2.6)
+[In summary](#sec-2.4) · [Examples](#sec-2.5) · [Self-check](#ex:review:02) · [Problems](#sec-2.6) · [Before you move on](#check-02)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -436,3 +436,10 @@ A child on a sled slides (starting from rest) down an icy slope that makes an an
 (c) How fast was the child going as she started up the second slope?\
 (d) How far up the second slope did she slide?
 ```
+
+(check-02)=
+## Before you move on
+
+Sketch a velocity graph for an object slowing down while moving in the negative direction.
+
+Next · [3. Momentum and Inertia](ch-03-momentum-and-inertia.md)

@@ -4,7 +4,7 @@ short_title: "Chapter 9. Rotational dynamics"
 label: ch-9
 ---
 
-[In summary](#sec-9.7) · [Examples](#sec-9.8) · [Self-check](#ex:review:09) · [Problems](#sec-9.9)
+[In summary](#sec-9.7) · [Examples](#sec-9.8) · [Self-check](#ex:review:09) · [Problems](#sec-9.9) · [Before you move on](#check-09)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -810,3 +810,10 @@ A $20-\mathrm{kg}$ plank of length $l=4 \mathrm{~m}$ is supported at both ends a
 (a) Draw an extended free-body diagram for the plank. Try to get the scale of the forces at least qualitatively right.\
 (b) Find the upwards force on the plank exerted by each of the two supports.
 ```
+
+(check-09)=
+## Before you move on
+
+Why does the point of application matter when you calculate torque?
+
+Next · [10. Gravity](ch-10-gravity.md)

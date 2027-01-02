@@ -4,7 +4,7 @@ short_title: "Chapter 1. Reference frames, displacement, and velocity"
 label: ch-1
 ---
 
-[In summary](#sec-1.4) · [Examples](#sec-1.5) · [Self-check](#ex:review:01) · [Problems](#sec-1.6)
+[In summary](#sec-1.4) · [Examples](#sec-1.5) · [Self-check](#ex:review:01) · [Problems](#sec-1.6) · [Before you move on](#check-01)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -687,3 +687,10 @@ Suppose you are rowing across a river, as in {numref}`Figure %s <fig-1.7>`. Your
 (b) To row straight across you would need to have an upstream velocity component (relative to the current). How large would that be?\
 (c) If your rowing speed is still only 2 miles per hour, how long does it take you to row across the river now?
 ```
+
+(check-01)=
+## Before you move on
+
+How would two observers in uniform relative motion compare their measurements of displacement?
+
+Next · [2. Acceleration](ch-02-acceleration.md)

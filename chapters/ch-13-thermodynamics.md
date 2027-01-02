@@ -4,7 +4,7 @@ short_title: "Chapter 13. Thermodynamics"
 label: ch-13
 ---
 
-[In summary](#sec-13.5) · [Examples](#sec-13.6) · [Self-check](#ex:review:13) · [Problems](#sec-13.7)
+[In summary](#sec-13.5) · [Examples](#sec-13.6) · [Self-check](#ex:review:13) · [Problems](#sec-13.7) · [Before you move on](#check-13)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -497,3 +497,8 @@ Which of the following statements is true?\
 - Does a shuffled deck of cards have more or less entropy (in the thermodynamic sense) than an identical, ordered set of cards? Assume they are at the same temperature.
 
 - A diatomic gas molecule, such as $O_{2}$, can store kinetic energy in the form of vibrations and rotations, in addition to just translation of the center of mass. By contrast, a monoatomic gas molecule such as $C$ has virtually no kinetic energy (at normal temperatures) other than translational kinetic energy. Which kind of gas do you expect to have a larger molar heat capacity (heat capacity per molecule)?
+
+(check-13)=
+## Before you move on
+
+How could you increase a system’s internal energy without heating it?

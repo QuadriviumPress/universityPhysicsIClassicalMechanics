@@ -4,7 +4,7 @@ short_title: "Chapter 3. Momentum and Inertia"
 label: ch-3
 ---
 
-[In summary](#sec-3.4) · [Examples](#sec-3.5) · [Self-check](#ex:review:03) · [Problems](#sec-3.6)
+[In summary](#sec-3.4) · [Examples](#sec-3.5) · [Self-check](#ex:review:03) · [Problems](#sec-3.6) · [Before you move on](#check-03)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -504,3 +504,10 @@ An object's position function is given by $x_{1}(t)=5+10 t$ (with $x_{1}$ in met
 (a) If the first object's mass is $1 / 3$ the mass of the second one, what is the position of the system's center of mass as a function of time?\
 (b) Under the same assumption, what is the velocity of the system's center of mass?
 ```
+
+(check-03)=
+## Before you move on
+
+When can two moving objects have zero total momentum?
+
+Next · [4. Kinetic Energy](ch-04-kinetic-energy.md)

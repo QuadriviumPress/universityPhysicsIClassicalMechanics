@@ -14,6 +14,10 @@ This is a web-native MyST Markdown edition of the Fall 2019 revision of
 mechanics for scientists and engineers, followed by waves and a brief
 introduction to thermodynamics.
 
+## Who this book is for
+
+This first university mechanics course is for students learning calculus alongside physics. Familiarity with algebra, trigonometry, and graphs will help you connect changes in position and momentum to interactions between objects.
+
 ## Start reading
 
 Read the [Preface](preface.md) or begin with
@@ -37,7 +41,7 @@ Try each question before opening it. Follow the link inside to review the topic.
 
 Zero. The finish and start coincide. The distance traveled is 400 m, but displacement depends only on the endpoints.
 
-[Review displacement](chapters/ch-01-reference-frames-displacement-and-velocity.md)
+[Review displacement](chapters/ch-01-reference-frames-displacement-and-velocity.md#sec-1.2.2)
 ```
 
 ```{admonition} A cart doubles its mass and halves its velocity. How does its momentum change?
@@ -45,7 +49,7 @@ Zero. The finish and start coincide. The distance traveled is 400 m, but displac
 
 Momentum stays the same. The two factors cancel in the product of mass and velocity.
 
-[Review momentum](chapters/ch-03-momentum-and-inertia.md)
+[Review momentum](chapters/ch-03-momentum-and-inertia.md#sec-3.2)
 ```
 
 ```{admonition} Where can you touch an ideal vibrating string without disturbing a particular standing mode?
@@ -53,7 +57,7 @@ Momentum stays the same. The two factors cancel in the product of mass and veloc
 
 At a node of that mode. Its displacement stays zero there throughout the cycle.
 
-[Review standing waves](chapters/ch-12-waves-in-one-dimension.md)
+[Review standing waves and nodes](chapters/ch-12-waves-in-one-dimension.md#sec-12.2)
 ```
 
 ## Downloadable editions

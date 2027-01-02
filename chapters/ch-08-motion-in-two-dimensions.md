@@ -4,7 +4,7 @@ short_title: "Chapter 8. Motion in two dimensions"
 label: ch-8
 ---
 
-[In summary](#sec-8.5) · [Examples](#sec-8.6) · [Self-check](#ex:review:08) · [Problems](#sec-8.8)
+[In summary](#sec-8.5) · [Examples](#sec-8.6) · [Self-check](#ex:review:08) · [Problems](#sec-8.8) · [Before you move on](#check-08)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -900,3 +900,10 @@ A man is standing on the platform of a merry-go-round, not holding on to anythin
 (f) What is the man's tangential acceleration during that time? Does his centripetal acceleration change? Why?\
 (g) How many turns does the platform make before coming to a complete stop?
 ```
+
+(check-08)=
+## Before you move on
+
+Which components of velocity change during ideal projectile motion?
+
+Next · [9. Rotational dynamics](ch-09-rotational-dynamics.md)

@@ -4,7 +4,7 @@ short_title: "Chapter 5. Interactions and energy"
 label: ch-5
 ---
 
-[In summary](#sec-5.5) · [Examples](#sec-5.6) · [Self-check](#ex:review:05) · [Problems](#sec-5.8)
+[In summary](#sec-5.5) · [Examples](#sec-5.6) · [Self-check](#ex:review:05) · [Problems](#sec-5.8) · [Before you move on](#check-05)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -516,3 +516,10 @@ here? Explain.\
 
 You shoot a 1-kg projectile straight up from a spring toy gun, and find that it reaches a height of 5 m . (How do you figure out the height? From the time of flight, of course! See {ref}`problem 2 from Chapter 2 <ch-2-problem-2>`.) You also measure that when you load the gun, the spring compresses a distance 10 cm . What is the value of the spring constant?
 ```
+
+(check-05)=
+## Before you move on
+
+How does your choice of system affect which interactions you describe with potential energy?
+
+Next · [6. Interactions, part 2: Forces](ch-06-interactions-part-2-forces.md)

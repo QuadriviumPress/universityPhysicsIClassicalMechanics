@@ -4,7 +4,7 @@ short_title: "Chapter 12. Waves in one dimension"
 label: ch-12
 ---
 
-[In summary](#sec-12.4) · [Examples](#sec-12.5) · [Self-check](#ex:review:12) · [Problems](#sec-12.7)
+[In summary](#sec-12.4) · [Examples](#sec-12.5) · [Self-check](#ex:review:12) · [Problems](#sec-12.7) · [Before you move on](#check-12)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -548,3 +548,10 @@ If the tension on both strings is the same,\
 (c) Sketch what the reflected wave would look like if the strings' densities were the opposite of what you answered in part (a).\
 Explain each of your answers briefly.
 ```
+
+(check-12)=
+## Before you move on
+
+Sketch a standing wave and mark where a light touch would leave it undisturbed.
+
+Next · [13. Thermodynamics](ch-13-thermodynamics.md)

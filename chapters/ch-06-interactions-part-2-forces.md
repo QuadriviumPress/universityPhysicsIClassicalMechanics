@@ -4,7 +4,7 @@ short_title: "Chapter 6. Interactions, part 2: Forces"
 label: ch-6
 ---
 
-[In summary](#sec-6.5) · [Examples](#sec-6.6) · [Self-check](#ex:review:06) · [Problems](#sec-6.7)
+[In summary](#sec-6.5) · [Examples](#sec-6.6) · [Self-check](#ex:review:06) · [Problems](#sec-6.7) · [Before you move on](#check-06)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -626,3 +626,10 @@ You stick two objects together, one with a mass of 10 kg and one with a mass of 
 
 Draw a free-body diagram for a $70-\mathrm{kg}$ person standing in an elevator carrying a $15-\mathrm{kg}$ backpack (do not consider the backpack a part of the person!). (a) if the elevator is not moving, and (b) if the elevator is accelerating downwards at $2 \mathrm{~m} / \mathrm{s}^{2}$. In each case, what is the magnitude of the normal force exerted on the person by the floor?
 ```
+
+(check-06)=
+## Before you move on
+
+Draw an interaction pair and mark the object each force acts on.
+
+Next · [7. Impulse, Work and Power](ch-07-impulse-work-and-power.md)

@@ -4,7 +4,7 @@ short_title: "Chapter 4. Kinetic Energy"
 label: ch-4
 ---
 
-[In summary](#sec-4.3) · [Examples](#sec-4.4) · [Self-check](#ex:review:04) · [Problems](#sec-4.5)
+[In summary](#sec-4.3) · [Examples](#sec-4.4) · [Self-check](#ex:review:04) · [Problems](#sec-4.5) · [Before you move on](#check-04)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -520,3 +520,10 @@ A 2-kg object, moving at $1 \mathrm{~m} / \mathrm{s}$, collides with a $1-\mathr
 (b) What is the maximum amount of kinetic energy that could be \"lost\" (converted to other forms of energy) in this collision?\
 (c) If $60 \%$ of the amount you calculated in part (b) is in fact converted into other forms of energy in the collision, what are the final velocities of the two objects?
 ```
+
+(check-04)=
+## Before you move on
+
+How can two objects have equal momenta but different kinetic energies?
+
+Next · [5. Interactions and energy](ch-05-interactions-and-energy.md)

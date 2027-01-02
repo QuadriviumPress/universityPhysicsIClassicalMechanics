@@ -4,7 +4,7 @@ short_title: "Chapter 7. Impulse, Work and Power"
 label: ch-7
 ---
 
-[In summary](#sec-7.6) · [Examples](#sec-7.7) · [Self-check](#ex:review:07) · [Problems](#sec-7.8)
+[In summary](#sec-7.6) · [Examples](#sec-7.7) · [Self-check](#ex:review:07) · [Problems](#sec-7.8) · [Before you move on](#check-07)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -660,3 +660,10 @@ A block of mass 3 kg slides on a horizontal, rough surface towards a spring with
 (a) Find the maximum compression of the spring.\
 (b) Draw work-energy bar diagrams for the process of the block coming to a halt, taking the system to be the block and the surface only.
 ```
+
+(check-07)=
+## Before you move on
+
+How do the areas under force–time and force–position graphs differ in meaning?
+
+Next · [8. Motion in two dimensions](ch-08-motion-in-two-dimensions.md)
