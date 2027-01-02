@@ -4,7 +4,7 @@ short_title: "Chapter 12. Waves in one dimension"
 label: ch-12
 ---
 
-[In summary](#sec-12.4) · [Examples](#sec-12.5) · [Self-check](#ex:review:12) · [Problems](#sec-12.7) · [Before you move on](#check-12)
+[In summary](#sec-12.4) · [Examples](#sec-12.5) · [Self-check](#ex:review:12) · [Problems](#sec-12.7) · [Fitting a standing wave](#worked-12) · [Before you move on](#check-12)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -548,6 +548,27 @@ If the tension on both strings is the same,\
 (c) Sketch what the reflected wave would look like if the strings' densities were the opposite of what you answered in part (a).\
 Explain each of your answers briefly.
 ```
+
+(worked-12)=
+## Fitting a standing wave
+
+**Quick reference** — For an ideal string fixed at both ends, $L=n\lambda/2$ with positive integer $n$.
+
+```{admonition} Worked example
+**Problem** — Three loops fit on a 1.2 m string. What is the wavelength?
+
+**Strategy** — Treat each loop between adjacent nodes as half a wavelength.
+
+**Solution** — Each loop spans 0.40 m, giving a wavelength of 0.80 m.
+
+**Check** — Three half-wavelengths total 1.2 m and place a node at each end.
+```
+
+```{warning} Common mistake
+Neighboring nodes are half a wavelength apart. The same displacement pattern repeats after two such intervals.
+```
+
+**Explore further** — See [vibrating strings in instruments](https://quadriviumpress.com/physicsOfMusic/ch-10-string-instruments/) in *Physics of Music*.
 
 (check-12)=
 ## Before you move on

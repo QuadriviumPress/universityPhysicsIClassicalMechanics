@@ -4,7 +4,7 @@ short_title: "Chapter 3. Momentum and Inertia"
 label: ch-3
 ---
 
-[In summary](#sec-3.4) · [Examples](#sec-3.5) · [Self-check](#ex:review:03) · [Problems](#sec-3.6) · [Before you move on](#check-03)
+[In summary](#sec-3.4) · [Examples](#sec-3.5) · [Self-check](#ex:review:03) · [Problems](#sec-3.6) · [Balancing momentum](#worked-03) · [Before you move on](#check-03)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -504,6 +504,27 @@ An object's position function is given by $x_{1}(t)=5+10 t$ (with $x_{1}$ in met
 (a) If the first object's mass is $1 / 3$ the mass of the second one, what is the position of the system's center of mass as a function of time?\
 (b) Under the same assumption, what is the velocity of the system's center of mass?
 ```
+
+(worked-03)=
+## Balancing momentum
+
+**Quick reference** — Total momentum is the signed sum of individual momenta in one dimension.
+
+```{admonition} Worked example
+**Problem** — A 2 kg cart moves right at 3 m/s. How fast must a 3 kg cart move for the pair to have zero total momentum?
+
+**Strategy** — Take right as positive and set the sum to zero.
+
+**Solution** — The first momentum is +6 kg m/s. The second needs −6 kg m/s, so its velocity is −2 m/s.
+
+**Check** — The two momenta cancel while both carts still have kinetic energy.
+```
+
+```{warning} Common mistake
+Adding speeds would discard the directions that make cancellation possible.
+```
+
+**Explore further** — See [conservation of linear momentum](https://quadriviumpress.com/dynamicsTextbook/ch-06-momentum-and-variable-mass/) in *Second-Year Dynamics*.
 
 (check-03)=
 ## Before you move on

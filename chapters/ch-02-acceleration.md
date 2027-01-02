@@ -4,7 +4,7 @@ short_title: "Chapter 2. Acceleration"
 label: ch-2
 ---
 
-[In summary](#sec-2.4) · [Examples](#sec-2.5) · [Self-check](#ex:review:02) · [Problems](#sec-2.6) · [Before you move on](#check-02)
+[In summary](#sec-2.4) · [Examples](#sec-2.5) · [Self-check](#ex:review:02) · [Problems](#sec-2.6) · [Reading a negative velocity](#worked-02) · [Before you move on](#check-02)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -436,6 +436,27 @@ A child on a sled slides (starting from rest) down an icy slope that makes an an
 (c) How fast was the child going as she started up the second slope?\
 (d) How far up the second slope did she slide?
 ```
+
+(worked-02)=
+## Reading a negative velocity
+
+**Quick reference** — Average acceleration is $\Delta v/\Delta t$ along the chosen positive axis.
+
+```{admonition} Worked example
+**Problem** — A cart’s velocity changes from −6 m/s to −2 m/s in 2 s. What is the average acceleration?
+
+**Strategy** — Subtract the signed starting velocity from the final velocity.
+
+**Solution** — The change is $-2-(-6)=+4$ m/s. The average acceleration is +2 m/s².
+
+**Check** — The final speed is smaller even though the acceleration is positive.
+```
+
+```{warning} Common mistake
+A positive acceleration points along the positive axis. Whether speed grows also depends on the velocity direction.
+```
+
+**Explore further** — See [updating velocity in a simulation](https://quadriviumpress.com/modernClassicalMechanics/ch-02-computing-and-mathematics/) in *Modern Classical Mechanics*.
 
 (check-02)=
 ## Before you move on

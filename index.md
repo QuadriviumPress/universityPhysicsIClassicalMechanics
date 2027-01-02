@@ -32,6 +32,8 @@ open the solution to compare your reasoning.
 This edition preserves the content of the source textbook. Its canonical
 source is the MyST Markdown in this repository.
 
+**Worked examples** · [Reading a negative velocity](chapters/ch-02-acceleration.md#worked-02) · [Balancing momentum](chapters/ch-03-momentum-and-inertia.md#worked-03) · [Fitting a standing wave](chapters/ch-12-waves-in-one-dimension.md#worked-12)
+
 ## Quick review
 
 Try each question before opening it. Follow the link inside to review the topic.
